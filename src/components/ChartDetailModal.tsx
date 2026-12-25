@@ -4,6 +4,7 @@ import {
   BookOpen,
   Calculator,
   Database,
+  ExternalLink,
   Lightbulb,
   X,
 } from 'lucide-react';
@@ -147,6 +148,28 @@ export function ChartDetailModal({ detail, onClose }: ChartDetailModalProps) {
                 <dd className="mt-0.5 font-medium text-slate-900">{detail.scoringRole}</dd>
               </div>
             </dl>
+
+            {detail.sourceLinks && detail.sourceLinks.length > 0 && (
+              <div className="mt-3 border-t border-slate-200/80 pt-3">
+                <p className="text-[11px] font-semibold text-slate-500">
+                  Direct Source Links
+                </p>
+                <div className="mt-1.5 flex flex-wrap gap-1.5">
+                  {detail.sourceLinks.map((link) => (
+                    <a
+                      key={link.url}
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 rounded-lg border border-blue-200/90 bg-white px-2.5 py-1 text-xs font-semibold text-blue-700 transition hover:border-blue-300 hover:bg-blue-50 hover:text-blue-800"
+                    >
+                      <span>{link.label}</span>
+                      <ExternalLink className="h-3 w-3 shrink-0" />
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </div>

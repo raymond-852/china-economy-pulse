@@ -1,4 +1,4 @@
-import type { IndicatorDetail, SeriesItem } from '../types';
+import type { IndicatorDetail, SeriesItem, SourceLink } from '../types';
 
 export const STATIC_INDICATOR_DETAILS: Record<string, IndicatorDetail> = {
   composite_prospect_score: {
@@ -19,6 +19,12 @@ export const STATIC_INDICATOR_DETAILS: Record<string, IndicatorDetail> = {
     frequency: 'Updated on every ETL run',
     origin: 'Derived from Official & Market Feeds',
     scoringRole: 'Executive Overview Ranking',
+    sourceLinks: [
+      { label: 'NBS China Portal', url: 'https://data.stats.gov.cn/english/' },
+      { label: 'PBOC Statistics', url: 'http://www.pbc.gov.cn/en/3688247/3688975/index.html' },
+      { label: 'BIS Data Portal', url: 'https://data.bis.org/' },
+      { label: 'World Bank China', url: 'https://data.worldbank.org/country/china' },
+    ],
   },
   population_pyramid: {
     id: 'population_pyramid',
@@ -39,6 +45,16 @@ export const STATIC_INDICATOR_DETAILS: Record<string, IndicatorDetail> = {
     frequency: 'Annual (5-year snapshots 2000–2025)',
     origin: 'World Bank API',
     scoringRole: 'Demographic Structural Hero',
+    sourceLinks: [
+      {
+        label: 'World Bank China Population',
+        url: 'https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CN',
+      },
+      {
+        label: 'UN World Population Prospects',
+        url: 'https://population.un.org/wpp/',
+      },
+    ],
   },
   vital_birth_death: {
     id: 'vital_birth_death',
@@ -59,6 +75,10 @@ export const STATIC_INDICATOR_DETAILS: Record<string, IndicatorDetail> = {
     frequency: 'Annual (2016–2025)',
     origin: 'NBS / DBnomics API',
     scoringRole: 'Demographic Vital Monitor',
+    sourceLinks: [
+      { label: 'DBnomics NBS A_A0302', url: 'https://db.nomics.world/NBS/A_A0302' },
+      { label: 'NBS Annual Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=C01' },
+    ],
   },
   vital_marriage_divorce: {
     id: 'vital_marriage_divorce',
@@ -79,6 +99,10 @@ export const STATIC_INDICATOR_DETAILS: Record<string, IndicatorDetail> = {
     frequency: 'Annual (2016–2024)',
     origin: 'NBS / DBnomics API',
     scoringRole: 'Household Formation Leading Indicator',
+    sourceLinks: [
+      { label: 'DBnomics NBS A_A0P0C', url: 'https://db.nomics.world/NBS/A_A0P0C' },
+      { label: 'Ministry of Civil Affairs (MCA)', url: 'https://www.mca.gov.cn/' },
+    ],
   },
 };
 
@@ -220,6 +244,172 @@ const CUSTOM_SERIES_NOTES: Record<
   },
 };
 
+const SERIES_SOURCE_LINKS: Record<string, SourceLink[]> = {
+  cn_gdp_growth: [
+    { label: 'NBS Quarterly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=B01' },
+    { label: 'EastMoney NBS GDP Table', url: 'https://data.eastmoney.com/cjsj/gdp.html' },
+  ],
+  cn_cpi_yoy: [
+    { label: 'NBS Monthly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney NBS CPI Table', url: 'https://data.eastmoney.com/cjsj/cpi.html' },
+  ],
+  cn_ppi_yoy: [
+    { label: 'NBS Monthly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney NBS PPI Table', url: 'https://data.eastmoney.com/cjsj/ppi.html' },
+  ],
+  cn_pboc_lpr_1y: [
+    { label: 'PBOC LPR Official Portal', url: 'http://www.pbc.gov.cn/en/3688229/3688335/3730270/index.html' },
+    { label: 'EastMoney PBOC LPR History', url: 'https://data.eastmoney.com/cjsj/globalRateLPR.html' },
+  ],
+  cn_pboc_lpr_5y: [
+    { label: 'PBOC LPR Official Portal', url: 'http://www.pbc.gov.cn/en/3688229/3688335/3730270/index.html' },
+    { label: 'EastMoney PBOC LPR History', url: 'https://data.eastmoney.com/cjsj/globalRateLPR.html' },
+  ],
+  cn_usd_cny: [
+    {
+      label: 'ECB CNY Reference Rate',
+      url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-cny.en.html',
+    },
+    { label: 'Frankfurter FX API', url: 'https://www.frankfurter.app/' },
+  ],
+  cn_csi300_proxy: [
+    { label: 'CSI 300 Official Page', url: 'https://www.csindex.com.cn/en/indices/index-detail/000300' },
+    { label: 'Yahoo Finance 000300.SS', url: 'https://finance.yahoo.com/quote/000300.SS/' },
+  ],
+  cn_business_climate: [
+    { label: 'NBS Quarterly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=B01' },
+    { label: 'EastMoney Business Climate Table', url: 'https://data.eastmoney.com/cjsj/qyjqzs.html' },
+  ],
+  cn_mfg_pmi: [
+    { label: 'NBS Monthly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney NBS PMI Table', url: 'https://data.eastmoney.com/cjsj/pmi.html' },
+  ],
+  cn_nonmfg_pmi: [
+    { label: 'NBS Monthly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney NBS PMI Table', url: 'https://data.eastmoney.com/cjsj/pmi.html' },
+  ],
+  cn_fai_yoy: [
+    { label: 'NBS Monthly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney NBS FAI Table', url: 'https://data.eastmoney.com/cjsj/gdzctz.html' },
+  ],
+  cn_customs_exports: [
+    { label: 'China Customs Statistics', url: 'http://english.customs.gov.cn/statics/report/monthly.html' },
+    { label: 'EastMoney GAC Trade Table', url: 'https://data.eastmoney.com/cjsj/hgjck.html' },
+  ],
+  cn_trade_balance: [
+    { label: 'China Customs Statistics', url: 'http://english.customs.gov.cn/statics/report/monthly.html' },
+    { label: 'EastMoney GAC Trade Table', url: 'https://data.eastmoney.com/cjsj/hgjck.html' },
+  ],
+  cn_tier1_new_home: [
+    { label: 'NBS 70-City Monthly Data', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney 70-City Home Prices', url: 'https://data.eastmoney.com/cjsj/newhouse.html' },
+  ],
+  cn_tier1_secondary_home: [
+    { label: 'NBS 70-City Monthly Data', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney 70-City Home Prices', url: 'https://data.eastmoney.com/cjsj/newhouse.html' },
+  ],
+  cn_retail_sales: [
+    { label: 'NBS Monthly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney Retail Sales Table', url: 'https://data.eastmoney.com/cjsj/xfp.html' },
+  ],
+  cn_retail_yoy: [
+    { label: 'NBS Monthly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+    { label: 'EastMoney Retail Sales Table', url: 'https://data.eastmoney.com/cjsj/xfp.html' },
+  ],
+  cn_m2_supply: [
+    { label: 'PBOC Monetary Statistics', url: 'http://www.pbc.gov.cn/en/3688247/3688975/index.html' },
+    { label: 'EastMoney PBOC M2 Table', url: 'https://data.eastmoney.com/cjsj/hbgyl.html' },
+  ],
+  cn_new_rmb_loans: [
+    { label: 'PBOC Monetary Statistics', url: 'http://www.pbc.gov.cn/en/3688247/3688975/index.html' },
+    { label: 'EastMoney PBOC New Loans', url: 'https://data.eastmoney.com/cjsj/xzxda.html' },
+  ],
+  cn_fx_reserves: [
+    { label: 'SAFE Official Reserves', url: 'https://www.safe.gov.cn/en/DataandStatistics/index.html' },
+    { label: 'EastMoney FX & Gold Table', url: 'https://data.eastmoney.com/cjsj/hjwh.html' },
+  ],
+  local_caam_nev_sales: [{ label: 'CAAM Official Portal', url: 'http://www.caam.org.cn/' }],
+  local_nfra_bank_npl: [{ label: 'NFRA Official Portal', url: 'https://www.nfra.gov.cn/' }],
+  local_pboc_hh_loans: [
+    { label: 'PBOC Financial Statistics', url: 'http://www.pbc.gov.cn/diaochatongjisi/' },
+  ],
+  local_scfi_freight: [
+    { label: 'Shanghai Shipping Exchange (SCFI)', url: 'https://en.sse.net.cn/indices/scfinew.jsp' },
+  ],
+  local_nbs_urban_unemp: [
+    { label: 'NBS Monthly Data Portal', url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=A01' },
+  ],
+};
+
+function resolveSourceLinks(series: SeriesItem): SourceLink[] {
+  if (SERIES_SOURCE_LINKS[series.id]) {
+    return SERIES_SOURCE_LINKS[series.id];
+  }
+
+  // World Bank WDI indicators: "WB / <INDICATOR_CODE>"
+  if (series.sourceCode.startsWith('WB / ')) {
+    const code = series.sourceCode.replace('WB / ', '').trim();
+    return [
+      {
+        label: `World Bank (${code})`,
+        url: `https://data.worldbank.org/indicator/${encodeURIComponent(code)}?locations=CN`,
+      },
+      {
+        label: 'World Bank JSON API',
+        url: `https://api.worldbank.org/v2/country/CHN/indicator/${encodeURIComponent(code)}?format=json`,
+      },
+    ];
+  }
+
+  // BIS series via DBnomics: "BIS / <DATASET> / <SERIES_CODE>"
+  if (series.sourceCode.startsWith('BIS / ')) {
+    const parts = series.sourceCode.split('/').map((p) => p.trim());
+    if (parts.length >= 3) {
+      const dataset = parts[1];
+      const code = parts[2];
+      return [
+        {
+          label: `DBnomics BIS (${code})`,
+          url: `https://db.nomics.world/BIS/${encodeURIComponent(dataset)}/${encodeURIComponent(code)}`,
+        },
+        {
+          label: 'BIS Data Portal',
+          url: 'https://data.bis.org/',
+        },
+      ];
+    }
+  }
+
+  // NBS Yearbook series via DBnomics: "NBS / <DATASET> / <SERIES_CODE>"
+  if (series.sourceCode.startsWith('NBS / ') && series.origin.includes('DBnomics')) {
+    const parts = series.sourceCode.split('/').map((p) => p.trim());
+    if (parts.length >= 3) {
+      const dataset = parts[1];
+      const code = parts[2];
+      return [
+        {
+          label: `DBnomics NBS (${code})`,
+          url: `https://db.nomics.world/NBS/${encodeURIComponent(dataset)}/${encodeURIComponent(code)}`,
+        },
+        {
+          label: 'NBS Annual Data Portal',
+          url: 'https://data.stats.gov.cn/english/easyquery.htm?cn=C01',
+        },
+      ];
+    }
+  }
+
+  // Blended China Equity Baskets: direct quote links for every constituent
+  if (series.constituents && series.constituents.length > 0) {
+    return series.constituents.map((c) => ({
+      label: `${c.ticker} (${c.symbol})`,
+      url: `https://finance.yahoo.com/quote/${encodeURIComponent(c.symbol)}/`,
+    }));
+  }
+
+  return [{ label: 'NBS China Portal', url: 'https://data.stats.gov.cn/english/' }];
+}
+
 export function getIndicatorDetail(series: SeriesItem): IndicatorDetail {
   const custom = CUSTOM_SERIES_NOTES[series.id];
   const isEquityBasket = Boolean(series.constituents && series.constituents.length > 0);
@@ -277,5 +467,6 @@ export function getIndicatorDetail(series: SeriesItem): IndicatorDetail {
             series.polarity === 'higher_better' ? 'Higher = Better' : 'Lower = Better'
           })`
         : 'Contextual Monitor (0.0× Neutral)',
+    sourceLinks: resolveSourceLinks(series),
   };
 }
