@@ -1,0 +1,150 @@
+name: Scheduled Cloud ETL Data Refresh
+
+on:
+  schedule:
+    # Weekly Monday 02:00 UTC + 1st & 16th 03:00 UTC (following monthly NBS/PBOC releases)
+    - cron: '0 2 * * 1'
+    - cron: '0 3 1,16 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+jobs:
+  refresh-data:
+    runs-on: ubuntu-latest
+    outputs:
+      pushed: ${{ steps.commit.outputs.pushed }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Cloud ETL
+        run: python3 etl/run_etl.py --mode cloud
+
+      - name: Inspect ETL status
+        id: status
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          with open('public/data/etl_status.json', 'r', encoding='utf-8') as f:
+              s = json.load(f)
+          updates = s.get('newDataUpdates', [])
+          needs_local = bool(s.get('needsLocalAttention', False))
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as out:
+              out.write(f"has_updates={'true' if len(updates) > 0 else 'false'}\n")
+              out.write(f"update_count={len(updates)}\n")
+              out.write(f"needs_local={'true' if needs_local else 'false'}\n")
+          EOF
+
+      - name: Commit and push updated data
+        id: commit
+        run: |
+          if [[ "${{ steps.status.outputs.has_updates }}" == "true" || "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data/
+            if git diff --cached --quiet; then
+              echo "pushed=false" >> "$GITHUB_OUTPUT"
+            else
+              git commit -m "chore(data): automated cloud ETL refresh ($(date -u '+%Y-%m-%d'))"
+              git push origin main
+              echo "pushed=true" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Manage local-refresh attention issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const status = JSON.parse(fs.readFileSync('public/data/etl_status.json', 'utf8'));
+            const label = 'data-refresh-needed';
+            const { owner, repo } = context.repo;
+
+            try {
+              await github.rest.issues.getLabel({ owner, repo, name: label });
+            } catch {
+              await github.rest.issues.createLabel({
+                owner,
+                repo,
+                name: label,
+                color: 'd97706',
+                description: 'Automated alert when official China feeds need local ETL attention'
+              });
+            }
+
+            const existing = await github.rest.issues.listForRepo({
+              owner,
+              repo,
+              state: 'open',
+              labels: label
+            });
+
+            if (status.needsLocalAttention) {
+              const reasons = (status.localAttentionReasons || []).map(r => `- ${r}`).join('\n');
+              const body = [
+                'Automated Cloud ETL detected stale or unavailable feeds requiring local refresh:',
+                '',
+                reasons,
+                '',
+                '### How to refresh locally',
+                '```bash',
+                './scripts/run_local_etl.sh --push',
+                '```',
+                '',
+                `Generated at: \`${status.generatedAt}\``
+              ].join('\n');
+
+              if (existing.data.length > 0) {
+                await github.rest.issues.update({
+                  owner,
+                  repo,
+                  issue_number: existing.data[0].number,
+                  body
+                });
+              } else {
+                await github.rest.issues.create({
+                  owner,
+                  repo,
+                  title: 'Data Refresh Needed: China Economy Pulse Local ETL',
+                  body,
+                  labels: [label],
+                  assignees: [owner]
+                });
+              }
+            } else if (existing.data.length > 0) {
+              for (const issue of existing.data) {
+                await github.rest.issues.createComment({
+                  owner,
+                  repo,
+                  issue_number: issue.number,
+                  body: `All tracked feeds are healthy as of \`${status.generatedAt}\`. Closing automatically.`
+                });
+                await github.rest.issues.update({
+                  owner,
+                  repo,
+                  issue_number: issue.number,
+                  state: 'closed'
+                });
+              }
+            }
+
+  deploy:
+    needs: refresh-data
+    if: needs.refresh-data.outputs.pushed == 'true'
+    uses: ./.github/workflows/deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

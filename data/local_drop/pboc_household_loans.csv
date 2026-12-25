@@ -1,0 +1,5 @@
+# Optional Local ETL Drop — PBOC Household Medium & Long-Term Loans (RMB Trillion)
+# Official Source: People's Bank of China (PBOC / 中国人民银行) Financial Statistics Report
+# Portal: http://www.pbc.gov.cn/diaochatongjisi/
+# Format: YYYY-MM,value (leave empty until real official data is added)
+date,value

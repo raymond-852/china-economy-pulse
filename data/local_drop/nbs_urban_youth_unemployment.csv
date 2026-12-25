@@ -1,0 +1,5 @@
+# Optional Local ETL Drop — NBS Monthly Surveyed Urban Unemployment Rate (%)
+# Official Source: National Bureau of Statistics of China (NBS / 国家统计局)
+# Portal: https://data.stats.gov.cn/
+# Format: YYYY-MM,value (leave empty until real official data is added)
+date,value

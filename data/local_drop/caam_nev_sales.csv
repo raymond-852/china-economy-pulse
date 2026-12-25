@@ -1,0 +1,5 @@
+# Optional Local ETL Drop — CAAM Monthly New Energy Vehicle (NEV) Sales (Thousand Units)
+# Official Source: China Association of Automobile Manufacturers (CAAM / 中国汽车工业协会)
+# Portal: http://www.caam.org.cn/
+# Format: YYYY-MM,value (leave empty until real official data is added; never use 0 for missing periods)
+date,value

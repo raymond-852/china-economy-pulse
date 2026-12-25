@@ -1,0 +1,5 @@
+# Optional Local ETL Drop — Shanghai Containerized Freight Index (SCFI, Index Points)
+# Official Source: Shanghai Shipping Exchange (SSE / 上海航运交易所)
+# Portal: https://en.sse.net.cn/indices/scfinew.jsp
+# Format: YYYY-MM,value (leave empty until real official data is added)
+date,value

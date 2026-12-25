@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-25T05:13:34Z",
+  "etlMode": "local",
+  "totalSeries": 55,
+  "newDataUpdates": [
+    {
+      "id": "cn_usd_cny",
+      "title": "USD / CNY Spot Exchange Rate",
+      "previousDate": "2025-06",
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_csi300_proxy",
+      "title": "CSI 300 Equity Benchmark",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_eq_manufacturing",
+      "title": "China Manufacturing Bellwethers",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_eq_trade_ports",
+      "title": "China Trade & Logistics Bellwethers",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_eq_real_estate",
+      "title": "China Real Estate & Construction Bellwethers",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_eq_retail",
+      "title": "China Retail & Consumer Bellwethers",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_eq_tech_ai",
+      "title": "China Tech & AI Bellwethers",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_eq_energy_ev",
+      "title": "China Energy, Power & EV Bellwethers",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_eq_finance",
+      "title": "China Finance & Banking Bellwethers",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    },
+    {
+      "id": "cn_eq_healthcare",
+      "title": "China Healthcare & Pharma Bellwethers",
+      "previousDate": null,
+      "latestDate": "2026-12"
+    }
+  ],
+  "failedCloudFetches": [],
+  "staleSeries": [],
+  "needsLocalAttention": false,
+  "localAttentionReasons": []
+}

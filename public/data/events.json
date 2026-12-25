@@ -1,0 +1,152 @@
+{
+  "updatedAt": "2026-12-25",
+  "events": [
+    {
+      "id": "fx_reform_2015",
+      "kind": "point",
+      "title": "PBOC \"811\" FX Fixing Reform (811汇改)",
+      "shortLabel": "811 FX Reform",
+      "category": "FX & Monetary Policy",
+      "color": "#0284c7",
+      "date": "2015-08",
+      "industries": ["macro", "trade_ports", "finance"],
+      "summary": "The People's Bank of China (中国人民银行) reformed the daily USD/CNY central parity mechanism to track the previous day's onshore closing rate, triggering an initial ~3% renminbi repricing and tighter cross-border capital management.",
+      "businessImpact": "Increased two-way FX volatility for exporters, importers, and USD-bond issuers; prompted corporates to hedge currency exposure and triggered a multi-year drawdown and stabilization in official FX reserves."
+    },
+    {
+      "id": "us_china_trade_war",
+      "kind": "period",
+      "title": "US-China Trade War & Section 301 Tariffs (中美贸易摩擦)",
+      "shortLabel": "Trade War",
+      "category": "Trade Policy",
+      "color": "#ea580c",
+      "startDate": "2018-07",
+      "endDate": "2019-12",
+      "industries": ["macro", "manufacturing", "trade_ports", "tech_ai"],
+      "summary": "Successive rounds of US Section 301 tariffs on up to US$370B of Chinese imports and retaliatory Chinese tariffs reshaped bilateral trade flows until the January 2020 Phase One agreement.",
+      "businessImpact": "Accelerated China+1 manufacturing diversification into ASEAN/Mexico, weighed on export-oriented factory capex and business confidence, and catalyzed domestic semiconductor and industrial supply-chain localization."
+    },
+    {
+      "id": "zero_covid_period",
+      "kind": "period",
+      "title": "Zero-COVID Controls & Dec 2022 Reopening (动态清零与放开)",
+      "shortLabel": "Zero-COVID",
+      "category": "External Shock",
+      "color": "#e11d48",
+      "startDate": "2020-01",
+      "endDate": "2022-12",
+      "industries": ["all"],
+      "summary": "Strict epidemic containment, city-level lockdowns (including Shanghai in Q2 2022), and border closures preserved early industrial supply chains in 2020–2021 before weighing heavily on services, retail footfall, and youth employment until abrupt reopening in December 2022.",
+      "businessImpact": "Created sharp divergence between booming goods exports and depressed offline consumption/hospitality, drove precautionary household savings higher, and produced multi-year base effects across retail, PMI, and healthcare data."
+    },
+    {
+      "id": "three_red_lines",
+      "kind": "point",
+      "title": "\"Three Red Lines\" Property Deleveraging (三条红线)",
+      "shortLabel": "Three Red Lines",
+      "category": "Regulatory Policy",
+      "color": "#be123c",
+      "date": "2020-08",
+      "industries": ["macro", "real_estate", "finance", "personal_debt"],
+      "summary": "PBOC and MOHURD (住建部) introduced strict leverage caps on property developers (liability-to-asset, net gearing, and cash-to-short-term-debt ratios) to curb systemic real estate debt expansion.",
+      "businessImpact": "Triggered a multi-year developer liquidity squeeze, steep declines in land sales and new housing starts, lower local government fiscal revenues, and persistent household wealth drag across property-linked sectors."
+    },
+    {
+      "id": "tech_regulatory_reset",
+      "kind": "period",
+      "title": "Platform Tech & Antitrust Regulatory Reset (平台经济整改)",
+      "shortLabel": "Tech Reset",
+      "category": "Regulatory Policy",
+      "color": "#7c3aed",
+      "startDate": "2021-04",
+      "endDate": "2022-04",
+      "industries": ["tech_ai", "retail", "finance"],
+      "summary": "Chinese regulators (SAMR, CAC, PBOC) enforced sweeping antitrust, data-security, gaming, and fintech rules across major consumer internet platforms before signaling normalization in April 2022.",
+      "businessImpact": "Compressed valuation multiples for HK-listed internet leaders, curtailed aggressive consumer-platform subsidies, and redirected capital and R&D toward hard tech, AI infrastructure, and semiconductors."
+    },
+    {
+      "id": "three_child_policy",
+      "kind": "point",
+      "title": "Three-Child Policy & Birth Support Shift (三孩政策)",
+      "shortLabel": "3-Child Policy",
+      "category": "Demographic Policy",
+      "color": "#0f766e",
+      "date": "2021-05",
+      "industries": ["population_labor", "healthcare", "retail"],
+      "summary": "Following the Seventh National Population Census, Beijing lifted family size limits to three children per couple and rolled out childcare subsidies, tax deductions, and education-cost reforms.",
+      "businessImpact": "Highlights structural aging and shrinking labor-force cohorts—creating long-term headwinds for first-time housing and mass consumption while expanding structural demand for healthcare, automation, and eldercare."
+    },
+    {
+      "id": "may17_property_rescue",
+      "kind": "point",
+      "title": "\"May 17\" Property Rescue Package (517楼市新政)",
+      "shortLabel": "517 Property",
+      "category": "Housing Policy",
+      "color": "#d97706",
+      "date": "2024-05",
+      "industries": ["real_estate", "personal_debt", "finance"],
+      "summary": "PBOC scrapped the nationwide mortgage rate floor, cut minimum down-payment ratios to 15% for first-time buyers, and launched a RMB 300B relending facility for local SOEs to absorb unsold housing inventory.",
+      "businessImpact": "Lowered mortgage entry barriers and financing costs for homebuyers, helping stabilize Tier-1 secondary transaction volumes while gradually addressing developer inventory overhang."
+    },
+    {
+      "id": "sept24_stimulus_pivot",
+      "kind": "point",
+      "title": "\"Sept 24\" PBOC & Politburo Stimulus Pivot (924政策组合拳)",
+      "shortLabel": "924 Stimulus",
+      "category": "Monetary & Fiscal Policy",
+      "color": "#059669",
+      "date": "2024-09",
+      "industries": ["macro", "finance", "real_estate", "retail", "tech_ai", "personal_debt"],
+      "summary": "Coordinated PBOC rate/RRR cuts, existing mortgage rate reductions, equity market swap/relending facilities, and an unusual September Politburo pledge to \"halt the decline and stabilize\" the property market.",
+      "businessImpact": "Sparked a sharp re-rating across onshore A-shares and HKEX tech/consumer equities, reduced household mortgage debt-service burdens, and signaled a decisive policy floor for growth."
+    },
+    {
+      "id": "local_debt_swap_10t",
+      "kind": "point",
+      "title": "NPC RMB 10T Local Debt Swap Package (10万亿化债方案)",
+      "shortLabel": "10T Debt Swap",
+      "category": "Fiscal Policy",
+      "color": "#4f46e5",
+      "date": "2024-11",
+      "industries": ["macro", "finance", "real_estate", "manufacturing"],
+      "summary": "The National People's Congress Standing Committee approved RMB 10 trillion in multi-year local government special bond quotas to replace high-cost LGFV hidden debt through 2028.",
+      "businessImpact": "Relieves local fiscal liquidity bottlenecks, lowers municipal interest costs by an estimated RMB 600B over five years, and eases arrears to contractors, state banks, and healthcare/infrastructure suppliers."
+    },
+    {
+      "id": "consumer_trade_in_2025",
+      "kind": "point",
+      "title": "Expanded Consumer Goods Trade-In Program (以旧换新加力扩围)",
+      "shortLabel": "Trade-In Boost",
+      "category": "Fiscal Policy",
+      "color": "#0891b2",
+      "date": "2025-01",
+      "industries": ["retail", "energy_ev", "manufacturing", "tech_ai"],
+      "summary": "NDRC and MOF doubled ultra-long special treasury bond funding for consumer trade-in subsidies, expanding coverage to smartphones, tablets, home appliances, and New Energy Vehicles (NEVs).",
+      "businessImpact": "Directly boosted retail sales of appliances, electronics, and EVs while supporting domestic leaders such as BYD, CATL, Midea, Xiaomi, and major e-commerce platforms."
+    },
+    {
+      "id": "us_tariff_shock_2025",
+      "kind": "point",
+      "title": "2025 US Reciprocal Tariff Shock & Trade Re-Routing (关税冲击)",
+      "shortLabel": "2025 Tariffs",
+      "category": "Trade Policy",
+      "color": "#dc2626",
+      "date": "2025-04",
+      "industries": ["macro", "trade_ports", "manufacturing", "tech_ai", "energy_ev"],
+      "summary": "Sharp escalation in US reciprocal tariffs on Chinese goods triggered front-loaded shipments, bilateral negotiations, and accelerated export diversification toward ASEAN, Europe, Latin America, and the Middle East.",
+      "businessImpact": "Amplified monthly volatility in customs export prints and container freight rates, pressuring US-exposed exporters while reinforcing Beijing's push toward domestic consumption and tech self-reliance."
+    },
+    {
+      "id": "fyp15_launch_2026",
+      "kind": "point",
+      "title": "15th Five-Year Plan Launch (十五五规划开局)",
+      "shortLabel": "15th FYP",
+      "category": "Structural Policy",
+      "color": "#2563eb",
+      "date": "2026-03",
+      "industries": ["macro", "tech_ai", "energy_ev", "healthcare", "retail", "manufacturing"],
+      "summary": "China's 15th Five-Year Plan (2026–2030) kicked off at the March 2026 Two Sessions (两会), prioritizing AI & semiconductor self-sufficiency, green grid/EV buildout, household consumption share expansion, and silver-economy healthcare.",
+      "businessImpact": "Sets medium-term state capex and subsidy priorities favoring AI compute, grid storage, innovative biopharma, medical equipment, and domestic service consumption."
+    }
+  ]
+}

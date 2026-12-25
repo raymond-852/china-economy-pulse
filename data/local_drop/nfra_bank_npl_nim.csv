@@ -1,0 +1,5 @@
+# Optional Local ETL Drop — NFRA Commercial Bank NPL Ratio (%)
+# Official Source: National Financial Regulatory Administration (NFRA / 国家金融监督管理总局)
+# Portal: https://www.nfra.gov.cn/
+# Format: YYYY-Q1..Q4,value (leave empty until real official data is added)
+date,value
