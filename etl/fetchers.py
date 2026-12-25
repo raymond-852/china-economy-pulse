@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import csv
 import datetime as dt
+import io
 import json
 import math
 import ssl
@@ -18,13 +19,17 @@ import threading
 import time
 import urllib.parse
 import urllib.request
+import zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 _YAHOO_LOCK = threading.Lock()
 _LAST_YAHOO_TS = 0.0
+_DBN_LOCK = threading.Lock()
+_LAST_DBN_TS = 0.0
 _EQUITY_CACHE: Dict[Tuple[str, int], List[Tuple[str, float]]] = {}
+_BIS_BULK_CACHE: Dict[str, Dict[str, List[Tuple[str, float]]]] = {}
 _CACHE_LOCK = threading.Lock()
 
 USER_AGENT = (
@@ -212,6 +217,99 @@ def fetch_tier1_house_price(
     return out
 
 
+def fetch_bis_bulk_dataflow(dataflow: str) -> Dict[str, List[Tuple[str, float]]]:
+    """Download and cache official BIS bulk CSV zip from data.bis.org (pure stdlib zipfile+csv)."""
+    with _CACHE_LOCK:
+        if dataflow in _BIS_BULK_CACHE:
+            return _BIS_BULK_CACHE[dataflow]
+
+    url = f"https://data.bis.org/static/bulk/{dataflow}_csv_col.zip"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=30, context=SSL_CTX) as resp:
+        raw = resp.read()
+
+    parsed: Dict[str, List[Tuple[str, float]]] = {}
+    with zipfile.ZipFile(io.BytesIO(raw)) as zf:
+        csv_name = zf.namelist()[0]
+        with zf.open(csv_name) as fh:
+            reader = csv.DictReader(io.TextIOWrapper(fh, encoding="utf-8-sig"))
+            cols = reader.fieldnames or []
+            period_cols = [
+                c
+                for c in cols
+                if len(c) >= 4
+                and c[:4].isdigit()
+                and (len(c) == 4 or "-Q" in c or (len(c) == 7 and c[4] == "-"))
+            ]
+            for row in reader:
+                series_key = (row.get("Series") or row.get("KEY") or "").strip()
+                if not series_key or ":CN" not in series_key:
+                    continue
+                pts: List[Tuple[str, float]] = []
+                for p in period_cols:
+                    num = _to_float(row.get(p))
+                    if num is not None:
+                        pts.append((p, num))
+                if pts:
+                    pts.sort(key=lambda x: x[0])
+                    parsed[series_key] = pts
+
+    with _CACHE_LOCK:
+        _BIS_BULK_CACHE[dataflow] = parsed
+    return parsed
+
+
+def fetch_bis_sdmx_csv(
+    dataflow: str,
+    series_key: str,
+    version: str = "1.0",
+    scale: float = 1.0,
+    min_year: int = 2000,
+) -> List[Tuple[str, float]]:
+    """Fetch official BIS series via direct SDMX v2 CSV API, falling back to official BIS bulk CSV."""
+    # 1. Primary: Direct BIS SDMX v2 CSV API (https://stats.bis.org/api/v2/data/dataflow/BIS/...)
+    sdmx_url = (
+        f"https://stats.bis.org/api/v2/data/dataflow/BIS/{dataflow}/{version}/"
+        f"{urllib.parse.quote(series_key, safe='.')}?format=csv"
+    )
+    try:
+        req = urllib.request.Request(
+            sdmx_url,
+            headers={"User-Agent": USER_AGENT, "Accept": "text/csv, */*"},
+        )
+        with urllib.request.urlopen(req, timeout=10, context=SSL_CTX) as resp:
+            body = resp.read().decode("utf-8-sig", errors="ignore")
+            reader = csv.DictReader(io.StringIO(body))
+            out: List[Tuple[str, float]] = []
+            for row in reader:
+                p = str(row.get("TIME_PERIOD") or "").strip()
+                num = _to_float(row.get("OBS_VALUE"))
+                if not p or num is None or len(p) < 4 or not p[:4].isdigit():
+                    continue
+                if int(p[:4]) < min_year:
+                    continue
+                out.append((p, round(num * scale, 4)))
+            if out:
+                out.sort(key=lambda x: x[0])
+                return out
+    except Exception:
+        pass
+
+    # 2. Automatic official fallback: BIS Data Portal bulk CSV archive (updated directly by BIS)
+    colon_key = series_key.replace(".", ":")
+    bulk_map = fetch_bis_bulk_dataflow(dataflow)
+    raw_pts = bulk_map.get(colon_key, [])
+    if raw_pts:
+        return [
+            (p, round(v * scale, 4))
+            for p, v in raw_pts
+            if int(p[:4]) >= min_year
+        ]
+
+    # 3. Last-resort fallback: DBnomics BIS mirror
+    return fetch_dbnomics_series("BIS", dataflow, series_key, scale=scale, min_year=min_year)
+
+
 def fetch_dbnomics_series(
     provider: str,
     dataset: str,
@@ -219,12 +317,18 @@ def fetch_dbnomics_series(
     scale: float = 1.0,
     min_year: int = 2000,
 ) -> List[Tuple[str, float]]:
-    """Fetch an official BIS or NBS series from DBnomics v22 API."""
+    """Fetch an official BIS or NBS series from DBnomics v22 API (throttled to avoid 429)."""
+    global _LAST_DBN_TS
     url = (
         f"https://api.db.nomics.world/v22/series/{provider}/{dataset}/"
         f"{urllib.parse.quote(series_code, safe='.')}?observations=1"
     )
-    payload = http_get_json(url, timeout=20)
+    with _DBN_LOCK:
+        elapsed = time.time() - _LAST_DBN_TS
+        if elapsed < 0.7:
+            time.sleep(0.7 - elapsed)
+        payload = http_get_json(url, timeout=20, retries=3)
+        _LAST_DBN_TS = time.time()
     docs = payload.get("series", {}).get("docs", [])
     if not docs:
         return []

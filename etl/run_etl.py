@@ -27,6 +27,7 @@ from etl.config import (  # noqa: E402
     SERIES_CONFIG,
 )
 from etl.fetchers import (  # noqa: E402
+    fetch_bis_sdmx_csv,
     fetch_dbnomics_series,
     fetch_eastmoney_rows,
     fetch_eastmoney_series,
@@ -398,6 +399,14 @@ def run_pipeline(mode: str) -> None:
             elif fetcher == "tier1_house":
                 pts = fetch_tier1_house_price(
                     field=p["field"], min_year=int(p.get("min_year", 2011))
+                )
+            elif fetcher == "bis_sdmx":
+                pts = fetch_bis_sdmx_csv(
+                    dataflow=p["dataflow"],
+                    series_key=p["series_key"],
+                    version=p.get("version", "1.0"),
+                    scale=float(p.get("scale", 1.0)),
+                    min_year=int(p.get("min_year", 2000)),
                 )
             elif fetcher == "dbnomics":
                 pts = fetch_dbnomics_series(

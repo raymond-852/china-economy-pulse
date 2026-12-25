@@ -2,10 +2,10 @@
   "meta": {
     "countryName": "China",
     "currencyCode": "CNY",
-    "generatedAt": "2026-12-25T05:13:34Z",
+    "generatedAt": "2026-12-25T07:31:35Z",
     "etlMode": "local",
     "overallStatus": "Stable",
-    "overallScore": 0.1,
+    "overallScore": 0.3,
     "statusCounts": {
       "expanding": 2,
       "stable": 4,
@@ -13,68 +13,7 @@
     },
     "totalIndustries": 11,
     "totalSeries": 55,
-    "newDataUpdates": [
-      {
-        "id": "cn_usd_cny",
-        "title": "USD / CNY Spot Exchange Rate",
-        "previousDate": "2025-06",
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_csi300_proxy",
-        "title": "CSI 300 Equity Benchmark",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_eq_manufacturing",
-        "title": "China Manufacturing Bellwethers",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_eq_trade_ports",
-        "title": "China Trade & Logistics Bellwethers",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_eq_real_estate",
-        "title": "China Real Estate & Construction Bellwethers",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_eq_retail",
-        "title": "China Retail & Consumer Bellwethers",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_eq_tech_ai",
-        "title": "China Tech & AI Bellwethers",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_eq_energy_ev",
-        "title": "China Energy, Power & EV Bellwethers",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_eq_finance",
-        "title": "China Finance & Banking Bellwethers",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      },
-      {
-        "id": "cn_eq_healthcare",
-        "title": "China Healthcare & Pharma Bellwethers",
-        "previousDate": null,
-        "latestDate": "2026-12"
-      }
-    ],
+    "newDataUpdates": [],
     "needsLocalAttention": false,
     "localAttentionReasons": []
   },
@@ -177,7 +116,7 @@
       "accent": "#2563eb",
       "description": "National GDP growth, CPI inflation, PBOC policy rates, USD/CNY FX, CSI 300 benchmark, and enterprise climate.",
       "status": "Contracting",
-      "prospectScore": -4.4,
+      "prospectScore": -4.5,
       "seriesCount": 6,
       "primaryKpi": {
         "seriesId": "cn_gdp_growth",
@@ -247,7 +186,7 @@
           "value": 4.6
         }
       ],
-      "takeaway": "Headwinds centered on CSI 300 Equity Benchmark (-15.6% YoY), weighing on near-term corporate operating visibility."
+      "takeaway": "Headwinds centered on CSI 300 Equity Benchmark (-15.7% YoY), weighing on near-term corporate operating visibility."
     },
     {
       "industryId": "manufacturing",
@@ -327,7 +266,7 @@
           "value": 49.4
         }
       ],
-      "takeaway": "Headwinds centered on China Manufacturing Bellwethers (-19.5% YoY), weighing on near-term corporate operating visibility."
+      "takeaway": "Headwinds centered on China Manufacturing Bellwethers (-19.4% YoY), weighing on near-term corporate operating visibility."
     },
     {
       "industryId": "trade_ports",
@@ -417,7 +356,7 @@
       "accent": "#ea580c",
       "description": "BIS real residential property prices, NBS Tier-1 new & secondary home prices, PBOC 5Y mortgage LPR, and developer/construction leaders.",
       "status": "Stable",
-      "prospectScore": -1.6,
+      "prospectScore": -1.3,
       "seriesCount": 5,
       "primaryKpi": {
         "seriesId": "cn_tier1_new_home",
@@ -487,7 +426,7 @@
           "value": 0.45
         }
       ],
-      "takeaway": "Mixed signals across tracked metrics, tempered by China Real Estate & Construction Bellwethers (-11.3% YoY)."
+      "takeaway": "Mixed signals across tracked metrics, tempered by China Real Estate & Construction Bellwethers (-11.6% YoY)."
     },
     {
       "industryId": "retail",
@@ -567,7 +506,7 @@
           "value": 4.4096
         }
       ],
-      "takeaway": "Headwinds centered on China Retail & Consumer Bellwethers (-10.7% YoY), weighing on near-term corporate operating visibility."
+      "takeaway": "Headwinds centered on China Retail & Consumer Bellwethers (-10.8% YoY), weighing on near-term corporate operating visibility."
     },
     {
       "industryId": "tech_ai",
@@ -582,11 +521,11 @@
       "primaryKpi": {
         "seriesId": "cn_eq_tech_ai",
         "label": "China Tech & AI Bellwethers",
-        "value": 535.09,
+        "value": 532.07,
         "unit": "Index (2019=100)",
         "date": "2026-12",
-        "yoy": -39.52,
-        "pop": -25.74,
+        "yoy": -39.86,
+        "pop": -26.16,
         "isRate": false
       },
       "sparkline": [
@@ -644,10 +583,10 @@
         },
         {
           "date": "2026-12",
-          "value": 535.09
+          "value": 532.07
         }
       ],
-      "takeaway": "Headwinds centered on China Tech & AI Bellwethers (-39.5% YoY), weighing on near-term corporate operating visibility."
+      "takeaway": "Headwinds centered on China Tech & AI Bellwethers (-39.9% YoY), weighing on near-term corporate operating visibility."
     },
     {
       "industryId": "energy_ev",
@@ -662,11 +601,11 @@
       "primaryKpi": {
         "seriesId": "cn_eq_energy_ev",
         "label": "China Energy, Power & EV Bellwethers",
-        "value": 436.56,
+        "value": 434.89,
         "unit": "Index (2019=100)",
         "date": "2026-12",
-        "yoy": -27.5,
-        "pop": -2.81,
+        "yoy": -27.78,
+        "pop": -3.19,
         "isRate": false
       },
       "sparkline": [
@@ -724,10 +663,10 @@
         },
         {
           "date": "2026-12",
-          "value": 436.56
+          "value": 434.89
         }
       ],
-      "takeaway": "Headwinds centered on China Energy, Power & EV Bellwethers (-27.5% YoY), weighing on near-term corporate operating visibility."
+      "takeaway": "Headwinds centered on China Energy, Power & EV Bellwethers (-27.8% YoY), weighing on near-term corporate operating visibility."
     },
     {
       "industryId": "finance",
@@ -737,16 +676,16 @@
       "accent": "#4f46e5",
       "description": "Broad money (M2), monthly new RMB bank loans, SAFE foreign exchange reserves, corporate credit-to-GDP, and major Chinese banks/insurers.",
       "status": "Stable",
-      "prospectScore": -0.9,
+      "prospectScore": -1.0,
       "seriesCount": 5,
       "primaryKpi": {
         "seriesId": "cn_eq_finance",
         "label": "China Finance & Banking Bellwethers",
-        "value": 194.24,
+        "value": 193.73,
         "unit": "Index (2019=100)",
         "date": "2026-12",
-        "yoy": 10.99,
-        "pop": -0.57,
+        "yoy": 10.7,
+        "pop": -0.83,
         "isRate": false
       },
       "sparkline": [
@@ -804,7 +743,7 @@
         },
         {
           "date": "2026-12",
-          "value": 194.24
+          "value": 193.73
         }
       ],
       "takeaway": "Mixed signals across tracked metrics, tempered by Monthly New RMB Bank Loans (-82.6% YoY)."
@@ -822,11 +761,11 @@
       "primaryKpi": {
         "seriesId": "cn_eq_healthcare",
         "label": "China Healthcare & Pharma Bellwethers",
-        "value": 171.55,
+        "value": 171.34,
         "unit": "Index (2019=100)",
         "date": "2026-12",
-        "yoy": 26.55,
-        "pop": 1.71,
+        "yoy": 26.39,
+        "pop": 1.59,
         "isRate": false
       },
       "sparkline": [
@@ -884,10 +823,10 @@
         },
         {
           "date": "2026-12",
-          "value": 171.55
+          "value": 171.34
         }
       ],
-      "takeaway": "Positive momentum led by China Healthcare & Pharma Bellwethers (+26.6% YoY), signaling constructive near-term business prospects."
+      "takeaway": "Positive momentum led by China Healthcare & Pharma Bellwethers (+26.4% YoY), signaling constructive near-term business prospects."
     },
     {
       "industryId": "personal_debt",
@@ -897,43 +836,19 @@
       "accent": "#be123c",
       "description": "BIS household debt-to-GDP, household credit outstanding, private sector debt service ratio, credit-to-GDP gap, and total private credit.",
       "status": "Stable",
-      "prospectScore": -0.4,
+      "prospectScore": 1.5,
       "seriesCount": 5,
       "primaryKpi": {
         "seriesId": "cn_hh_debt_gdp",
         "label": "Household Debt-to-GDP Ratio",
-        "value": 60.0,
+        "value": 56.2,
         "unit": "%",
-        "date": "2024-Q4",
-        "yoy": -0.5,
-        "pop": -0.1,
+        "date": "2026-Q2",
+        "yoy": -3.5,
+        "pop": -1.3,
         "isRate": true
       },
       "sparkline": [
-        {
-          "date": "2021-Q3",
-          "value": 60.1
-        },
-        {
-          "date": "2021-Q4",
-          "value": 60.0
-        },
-        {
-          "date": "2022-Q1",
-          "value": 59.9
-        },
-        {
-          "date": "2022-Q2",
-          "value": 60.1
-        },
-        {
-          "date": "2022-Q3",
-          "value": 60.3
-        },
-        {
-          "date": "2022-Q4",
-          "value": 60.1
-        },
         {
           "date": "2023-Q1",
           "value": 60.7
@@ -956,18 +871,42 @@
         },
         {
           "date": "2024-Q2",
-          "value": 60.4
+          "value": 60.5
         },
         {
           "date": "2024-Q3",
-          "value": 60.1
+          "value": 60.2
         },
         {
           "date": "2024-Q4",
           "value": 60.0
+        },
+        {
+          "date": "2025-Q1",
+          "value": 60.2
+        },
+        {
+          "date": "2025-Q2",
+          "value": 59.7
+        },
+        {
+          "date": "2025-Q3",
+          "value": 59.0
+        },
+        {
+          "date": "2025-Q4",
+          "value": 58.0
+        },
+        {
+          "date": "2026-Q1",
+          "value": 57.5
+        },
+        {
+          "date": "2026-Q2",
+          "value": 56.2
         }
       ],
-      "takeaway": "Mixed signals across tracked metrics, tempered by Total Private Non-Financial Credit-to-GDP (+2.9 pp YoY)."
+      "takeaway": "Mixed signals across tracked metrics, supported by Household Debt-to-GDP Ratio (-3.5 pp YoY)."
     },
     {
       "industryId": "population_labor",
@@ -4461,9 +4400,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 3909.87,
-      "latestYoy": -15.55,
-      "latestPop": -4.97,
+      "latestValue": 3902.84,
+      "latestYoy": -15.7,
+      "latestPop": -5.14,
       "observations": [
         {
           "date": "2015-05",
@@ -5301,9 +5240,9 @@
         },
         {
           "date": "2026-12",
-          "value": 3909.87,
-          "yoy": -15.55,
-          "pop": -4.97
+          "value": 3902.84,
+          "yoy": -15.7,
+          "pop": -5.14
         }
       ]
     },
@@ -9615,9 +9554,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 301.4,
-      "latestYoy": -19.52,
-      "latestPop": -6.11,
+      "latestValue": 301.92,
+      "latestYoy": -19.38,
+      "latestPop": -5.94,
       "observations": [
         {
           "date": "2015-05",
@@ -10455,46 +10394,46 @@
         },
         {
           "date": "2026-12",
-          "value": 301.4,
-          "yoy": -19.52,
-          "pop": -6.11
+          "value": 301.92,
+          "yoy": -19.38,
+          "pop": -5.94
         }
       ],
       "constituents": [
         {
           "ticker": "Midea",
           "symbol": "000333.SZ",
-          "latestPrice": 95.44,
+          "latestPrice": 95.7,
           "latestDate": "2026-12",
-          "yoyPct": 29.1
+          "yoyPct": 29.4
         },
         {
           "ticker": "Sany Heavy",
           "symbol": "600031.SS",
-          "latestPrice": 18.08,
+          "latestPrice": 18.0,
           "latestDate": "2026-12",
-          "yoyPct": -13.7
+          "yoyPct": -14.1
         },
         {
           "ticker": "Luxshare",
           "symbol": "002475.SZ",
-          "latestPrice": 47.13,
+          "latestPrice": 47.06,
           "latestDate": "2026-12",
-          "yoyPct": -16.2
+          "yoyPct": -16.3
         },
         {
           "ticker": "Inovance",
           "symbol": "300124.SZ",
-          "latestPrice": 59.11,
+          "latestPrice": 59.69,
           "latestDate": "2026-12",
-          "yoyPct": -20.7
+          "yoyPct": -20.0
         },
         {
           "ticker": "FII",
           "symbol": "601138.SS",
-          "latestPrice": 35.5,
+          "latestPrice": 35.36,
           "latestDate": "2026-12",
-          "yoyPct": -41.9
+          "yoyPct": -42.1
         }
       ]
     },
@@ -13572,9 +13511,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 154.18,
-      "latestYoy": 5.11,
-      "latestPop": 4.85,
+      "latestValue": 154.1,
+      "latestYoy": 5.05,
+      "latestPop": 4.79,
       "observations": [
         {
           "date": "2015-01",
@@ -14436,39 +14375,39 @@
         },
         {
           "date": "2026-12",
-          "value": 154.18,
-          "yoy": 5.11,
-          "pop": 4.85
+          "value": 154.1,
+          "yoy": 5.05,
+          "pop": 4.79
         }
       ],
       "constituents": [
         {
           "ticker": "COSCO",
           "symbol": "601919.SS",
-          "latestPrice": 18.38,
+          "latestPrice": 18.33,
           "latestDate": "2026-12",
-          "yoyPct": 21.1
+          "yoyPct": 20.8
         },
         {
           "ticker": "SF Holding",
           "symbol": "002352.SZ",
-          "latestPrice": 34.68,
+          "latestPrice": 34.67,
           "latestDate": "2026-12",
-          "yoyPct": -7.3
+          "yoyPct": -7.4
         },
         {
           "ticker": "SIPG",
           "symbol": "600018.SS",
-          "latestPrice": 6.22,
+          "latestPrice": 6.23,
           "latestDate": "2026-12",
-          "yoyPct": 20.0
+          "yoyPct": 20.4
         },
         {
           "ticker": "Air China",
           "symbol": "601111.SS",
-          "latestPrice": 6.15,
+          "latestPrice": 6.17,
           "latestDate": "2026-12",
-          "yoyPct": -34.4
+          "yoyPct": -34.2
         },
         {
           "ticker": "Daqin Rail",
@@ -14492,12 +14431,12 @@
       "weight": 1.2,
       "sourceName": "Bank for International Settlements (BIS) / NBS",
       "sourceCode": "BIS / WS_SPP / Q.CN.R.628",
-      "origin": "BIS / DBnomics API",
-      "freshness": "aging",
-      "latestDate": "2025-Q1",
-      "latestValue": 91.6149,
-      "latestYoy": -7.43,
-      "latestPop": -1.06,
+      "origin": "BIS SDMX API",
+      "freshness": "fresh",
+      "latestDate": "2026-Q3",
+      "latestValue": 83.7035,
+      "latestYoy": -5.79,
+      "latestPop": -0.79,
       "observations": [
         {
           "date": "2005-Q2",
@@ -14978,6 +14917,42 @@
           "value": 91.6149,
           "yoy": -7.43,
           "pop": -1.06
+        },
+        {
+          "date": "2025-Q2",
+          "value": 90.6763,
+          "yoy": -6.38,
+          "pop": -1.02
+        },
+        {
+          "date": "2025-Q3",
+          "value": 88.8506,
+          "yoy": -5.3,
+          "pop": -2.01
+        },
+        {
+          "date": "2025-Q4",
+          "value": 86.7897,
+          "yoy": -6.27,
+          "pop": -2.32
+        },
+        {
+          "date": "2026-Q1",
+          "value": 85.1336,
+          "yoy": -7.07,
+          "pop": -1.91
+        },
+        {
+          "date": "2026-Q2",
+          "value": 84.37,
+          "yoy": -6.95,
+          "pop": -0.9
+        },
+        {
+          "date": "2026-Q3",
+          "value": 83.7035,
+          "yoy": -5.79,
+          "pop": -0.79
         }
       ]
     },
@@ -17889,9 +17864,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 60.47,
-      "latestYoy": -11.35,
-      "latestPop": 2.16,
+      "latestValue": 60.27,
+      "latestYoy": -11.64,
+      "latestPop": 1.82,
       "observations": [
         {
           "date": "2014-11",
@@ -18765,9 +18740,9 @@
         },
         {
           "date": "2026-12",
-          "value": 60.47,
-          "yoy": -11.35,
-          "pop": 2.16
+          "value": 60.27,
+          "yoy": -11.64,
+          "pop": 1.82
         }
       ],
       "constituents": [
@@ -18781,23 +18756,23 @@
         {
           "ticker": "Poly Dev",
           "symbol": "600048.SS",
-          "latestPrice": 5.3,
+          "latestPrice": 5.28,
           "latestDate": "2026-12",
-          "yoyPct": -12.8
+          "yoyPct": -12.9
         },
         {
           "ticker": "CSCEC",
           "symbol": "601668.SS",
-          "latestPrice": 4.74,
+          "latestPrice": 4.72,
           "latestDate": "2026-12",
-          "yoyPct": -2.4
+          "yoyPct": -2.8
         },
         {
           "ticker": "Conch Cement",
           "symbol": "600585.SS",
-          "latestPrice": 17.72,
+          "latestPrice": 17.66,
           "latestDate": "2026-12",
-          "yoyPct": -16.1
+          "yoyPct": -16.4
         }
       ]
     },
@@ -22787,9 +22762,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 117.47,
-      "latestYoy": -10.7,
-      "latestPop": 4.34,
+      "latestValue": 117.35,
+      "latestYoy": -10.79,
+      "latestPop": 4.24,
       "observations": [
         {
           "date": "2015-03",
@@ -23633,18 +23608,18 @@
         },
         {
           "date": "2026-12",
-          "value": 117.47,
-          "yoy": -10.7,
-          "pop": 4.34
+          "value": 117.35,
+          "yoy": -10.79,
+          "pop": 4.24
         }
       ],
       "constituents": [
         {
           "ticker": "Moutai",
           "symbol": "600519.SS",
-          "latestPrice": 1533.0,
+          "latestPrice": 1531.49,
           "latestDate": "2026-12",
-          "yoyPct": 15.8
+          "yoyPct": 15.7
         },
         {
           "ticker": "Alibaba",
@@ -23663,16 +23638,16 @@
         {
           "ticker": "Yili",
           "symbol": "600887.SS",
-          "latestPrice": 34.2,
+          "latestPrice": 34.16,
           "latestDate": "2026-12",
-          "yoyPct": 25.3
+          "yoyPct": 25.2
         },
         {
           "ticker": "CTGDF",
           "symbol": "601888.SS",
-          "latestPrice": 50.19,
+          "latestPrice": 50.01,
           "latestDate": "2026-12",
-          "yoyPct": -46.4
+          "yoyPct": -46.6
         }
       ]
     },
@@ -24344,9 +24319,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 535.09,
-      "latestYoy": -39.52,
-      "latestPop": -25.74,
+      "latestValue": 532.07,
+      "latestYoy": -39.86,
+      "latestPop": -26.16,
       "observations": [
         {
           "date": "2014-12",
@@ -25214,9 +25189,9 @@
         },
         {
           "date": "2026-12",
-          "value": 535.09,
-          "yoy": -39.52,
-          "pop": -25.74
+          "value": 532.07,
+          "yoy": -39.86,
+          "pop": -26.16
         }
       ],
       "constituents": [
@@ -25244,16 +25219,16 @@
         {
           "ticker": "Innolight",
           "symbol": "300308.SZ",
-          "latestPrice": 365.1,
+          "latestPrice": 361.74,
           "latestDate": "2026-12",
-          "yoyPct": -39.9
+          "yoyPct": -40.5
         },
         {
           "ticker": "FII",
           "symbol": "601138.SS",
-          "latestPrice": 35.5,
+          "latestPrice": 35.36,
           "latestDate": "2026-12",
-          "yoyPct": -41.9
+          "yoyPct": -42.1
         }
       ]
     },
@@ -25687,9 +25662,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 436.56,
-      "latestYoy": -27.5,
-      "latestPop": -2.81,
+      "latestValue": 434.89,
+      "latestYoy": -27.78,
+      "latestPop": -3.19,
       "observations": [
         {
           "date": "2015-01",
@@ -26551,32 +26526,32 @@
         },
         {
           "date": "2026-12",
-          "value": 436.56,
-          "yoy": -27.5,
-          "pop": -2.81
+          "value": 434.89,
+          "yoy": -27.78,
+          "pop": -3.19
         }
       ],
       "constituents": [
         {
           "ticker": "CATL",
           "symbol": "300750.SZ",
-          "latestPrice": 207.0,
+          "latestPrice": 206.4,
           "latestDate": "2026-12",
-          "yoyPct": -42.3
+          "yoyPct": -42.5
         },
         {
           "ticker": "BYD",
           "symbol": "002594.SZ",
-          "latestPrice": 75.3,
+          "latestPrice": 74.7,
           "latestDate": "2026-12",
-          "yoyPct": -22.7
+          "yoyPct": -23.3
         },
         {
           "ticker": "Yangtze Pwr",
           "symbol": "600900.SS",
-          "latestPrice": 30.96,
+          "latestPrice": 30.91,
           "latestDate": "2026-12",
-          "yoyPct": 18.2
+          "yoyPct": 18.0
         },
         {
           "ticker": "PetroChina",
@@ -26588,9 +26563,9 @@
         {
           "ticker": "LONGi",
           "symbol": "601012.SS",
-          "latestPrice": 10.0,
+          "latestPrice": 9.93,
           "latestDate": "2026-12",
-          "yoyPct": -45.1
+          "yoyPct": -45.4
         }
       ]
     },
@@ -30759,12 +30734,12 @@
       "weight": 0.7,
       "sourceName": "Bank for International Settlements (BIS)",
       "sourceCode": "BIS / WS_TC / Q.CN.N.A.M.770.A",
-      "origin": "BIS / DBnomics API",
-      "freshness": "aging",
-      "latestDate": "2024-Q4",
-      "latestValue": 138.1,
-      "latestYoy": 3.4,
-      "latestPop": -1.3,
+      "origin": "BIS SDMX API",
+      "freshness": "fresh",
+      "latestDate": "2026-Q2",
+      "latestValue": 145.8,
+      "latestYoy": 3.8,
+      "latestPop": -0.6,
       "observations": [
         {
           "date": "2006-Q1",
@@ -30798,21 +30773,21 @@
         },
         {
           "date": "2007-Q2",
-          "value": 92.4,
-          "yoy": -8.5,
-          "pop": 0.0
+          "value": 92.5,
+          "yoy": -8.4,
+          "pop": 0.1
         },
         {
           "date": "2007-Q3",
-          "value": 91.2,
-          "yoy": -8.4,
-          "pop": -1.2
+          "value": 91.1,
+          "yoy": -8.5,
+          "pop": -1.4
         },
         {
           "date": "2007-Q4",
           "value": 88.8,
           "yoy": -8.9,
-          "pop": -2.4
+          "pop": -2.3
         },
         {
           "date": "2008-Q1",
@@ -30823,13 +30798,13 @@
         {
           "date": "2008-Q2",
           "value": 88.7,
-          "yoy": -3.7,
+          "yoy": -3.8,
           "pop": -0.6
         },
         {
           "date": "2008-Q3",
           "value": 88.4,
-          "yoy": -2.8,
+          "yoy": -2.7,
           "pop": -0.3
         },
         {
@@ -30864,15 +30839,15 @@
         },
         {
           "date": "2010-Q1",
-          "value": 110.9,
-          "yoy": 11.5,
-          "pop": 1.0
+          "value": 110.8,
+          "yoy": 11.4,
+          "pop": 0.9
         },
         {
           "date": "2010-Q2",
           "value": 111.8,
           "yoy": 4.9,
-          "pop": 0.9
+          "pop": 1.0
         },
         {
           "date": "2010-Q3",
@@ -30889,20 +30864,20 @@
         {
           "date": "2011-Q1",
           "value": 110.7,
-          "yoy": -0.2,
+          "yoy": -0.1,
           "pop": 0.0
         },
         {
           "date": "2011-Q2",
-          "value": 110.3,
-          "yoy": -1.5,
-          "pop": -0.4
+          "value": 110.2,
+          "yoy": -1.6,
+          "pop": -0.5
         },
         {
           "date": "2011-Q3",
           "value": 109.0,
           "yoy": -2.3,
-          "pop": -1.3
+          "pop": -1.2
         },
         {
           "date": "2011-Q4",
@@ -30918,15 +30893,15 @@
         },
         {
           "date": "2012-Q2",
-          "value": 115.2,
+          "value": 115.1,
           "yoy": 4.9,
-          "pop": 2.1
+          "pop": 2.0
         },
         {
           "date": "2012-Q3",
           "value": 117.6,
           "yoy": 8.6,
-          "pop": 2.4
+          "pop": 2.5
         },
         {
           "date": "2012-Q4",
@@ -30943,7 +30918,7 @@
         {
           "date": "2013-Q2",
           "value": 126.6,
-          "yoy": 11.4,
+          "yoy": 11.5,
           "pop": 1.8
         },
         {
@@ -30966,15 +30941,15 @@
         },
         {
           "date": "2014-Q2",
-          "value": 135.2,
-          "yoy": 8.6,
-          "pop": 2.5
+          "value": 135.1,
+          "yoy": 8.5,
+          "pop": 2.4
         },
         {
           "date": "2014-Q3",
           "value": 135.3,
           "yoy": 6.7,
-          "pop": 0.1
+          "pop": 0.2
         },
         {
           "date": "2014-Q4",
@@ -30991,7 +30966,7 @@
         {
           "date": "2015-Q2",
           "value": 142.2,
-          "yoy": 7.0,
+          "yoy": 7.1,
           "pop": 1.9
         },
         {
@@ -31104,123 +31079,159 @@
         },
         {
           "date": "2020-Q1",
-          "value": 133.5,
-          "yoy": 4.6,
-          "pop": 8.0
+          "value": 133.2,
+          "yoy": 4.3,
+          "pop": 7.7
         },
         {
           "date": "2020-Q2",
-          "value": 136.1,
-          "yoy": 8.6,
-          "pop": 2.6
+          "value": 135.5,
+          "yoy": 8.0,
+          "pop": 2.3
         },
         {
           "date": "2020-Q3",
-          "value": 135.6,
-          "yoy": 8.9,
-          "pop": -0.5
+          "value": 134.8,
+          "yoy": 8.1,
+          "pop": -0.7
         },
         {
           "date": "2020-Q4",
-          "value": 133.0,
-          "yoy": 7.5,
-          "pop": -2.6
+          "value": 131.9,
+          "yoy": 6.4,
+          "pop": -2.9
         },
         {
           "date": "2021-Q1",
-          "value": 131.4,
-          "yoy": -2.1,
-          "pop": -1.6
+          "value": 130.1,
+          "yoy": -3.1,
+          "pop": -1.8
         },
         {
           "date": "2021-Q2",
-          "value": 129.0,
-          "yoy": -7.1,
-          "pop": -2.4
+          "value": 127.4,
+          "yoy": -8.1,
+          "pop": -2.7
         },
         {
           "date": "2021-Q3",
-          "value": 127.1,
-          "yoy": -8.5,
-          "pop": -1.9
+          "value": 125.2,
+          "yoy": -9.6,
+          "pop": -2.2
         },
         {
           "date": "2021-Q4",
-          "value": 124.5,
-          "yoy": -8.5,
-          "pop": -2.6
+          "value": 122.4,
+          "yoy": -9.5,
+          "pop": -2.8
         },
         {
           "date": "2022-Q1",
-          "value": 127.6,
-          "yoy": -3.8,
+          "value": 125.5,
+          "yoy": -4.6,
           "pop": 3.1
         },
         {
           "date": "2022-Q2",
-          "value": 129.3,
-          "yoy": 0.3,
-          "pop": 1.7
+          "value": 127.1,
+          "yoy": -0.3,
+          "pop": 1.6
         },
         {
           "date": "2022-Q3",
-          "value": 129.5,
-          "yoy": 2.4,
-          "pop": 0.2
+          "value": 127.2,
+          "yoy": 2.0,
+          "pop": 0.1
         },
         {
           "date": "2022-Q4",
-          "value": 129.3,
-          "yoy": 4.8,
+          "value": 127.0,
+          "yoy": 4.6,
           "pop": -0.2
         },
         {
           "date": "2023-Q1",
-          "value": 134.6,
-          "yoy": 7.0,
+          "value": 132.3,
+          "yoy": 6.8,
           "pop": 5.3
         },
         {
           "date": "2023-Q2",
-          "value": 135.0,
-          "yoy": 5.7,
+          "value": 132.7,
+          "yoy": 5.6,
           "pop": 0.4
         },
         {
           "date": "2023-Q3",
-          "value": 135.4,
+          "value": 133.1,
           "yoy": 5.9,
           "pop": 0.4
         },
         {
           "date": "2023-Q4",
-          "value": 134.7,
+          "value": 132.4,
           "yoy": 5.4,
           "pop": -0.7
         },
         {
           "date": "2024-Q1",
-          "value": 138.9,
-          "yoy": 4.3,
-          "pop": 4.2
+          "value": 137.1,
+          "yoy": 4.8,
+          "pop": 4.7
         },
         {
           "date": "2024-Q2",
-          "value": 139.1,
-          "yoy": 4.1,
-          "pop": 0.2
+          "value": 137.8,
+          "yoy": 5.1,
+          "pop": 0.7
         },
         {
           "date": "2024-Q3",
-          "value": 139.4,
-          "yoy": 4.0,
-          "pop": 0.3
+          "value": 138.5,
+          "yoy": 5.4,
+          "pop": 0.7
         },
         {
           "date": "2024-Q4",
-          "value": 138.1,
-          "yoy": 3.4,
-          "pop": -1.3
+          "value": 137.7,
+          "yoy": 5.3,
+          "pop": -0.8
+        },
+        {
+          "date": "2025-Q1",
+          "value": 141.6,
+          "yoy": 4.5,
+          "pop": 3.9
+        },
+        {
+          "date": "2025-Q2",
+          "value": 142.0,
+          "yoy": 4.2,
+          "pop": 0.4
+        },
+        {
+          "date": "2025-Q3",
+          "value": 142.3,
+          "yoy": 3.8,
+          "pop": 0.3
+        },
+        {
+          "date": "2025-Q4",
+          "value": 142.7,
+          "yoy": 5.0,
+          "pop": 0.4
+        },
+        {
+          "date": "2026-Q1",
+          "value": 146.4,
+          "yoy": 4.8,
+          "pop": 3.7
+        },
+        {
+          "date": "2026-Q2",
+          "value": 145.8,
+          "yoy": 3.8,
+          "pop": -0.6
         }
       ]
     },
@@ -31240,9 +31251,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 194.24,
-      "latestYoy": 10.99,
-      "latestPop": -0.57,
+      "latestValue": 193.73,
+      "latestYoy": 10.7,
+      "latestPop": -0.83,
       "observations": [
         {
           "date": "2015-05",
@@ -32080,46 +32091,46 @@
         },
         {
           "date": "2026-12",
-          "value": 194.24,
-          "yoy": 10.99,
-          "pop": -0.57
+          "value": 193.73,
+          "yoy": 10.7,
+          "pop": -0.83
         }
       ],
       "constituents": [
         {
           "ticker": "ICBC",
           "symbol": "601398.SS",
-          "latestPrice": 9.02,
+          "latestPrice": 8.96,
           "latestDate": "2026-12",
-          "yoyPct": 18.5
+          "yoyPct": 17.7
         },
         {
           "ticker": "CMB",
           "symbol": "600036.SS",
-          "latestPrice": 44.08,
+          "latestPrice": 44.09,
           "latestDate": "2026-12",
           "yoyPct": 10.0
         },
         {
           "ticker": "Ping An",
           "symbol": "601318.SS",
-          "latestPrice": 55.06,
+          "latestPrice": 54.93,
           "latestDate": "2026-12",
-          "yoyPct": -16.2
+          "yoyPct": -16.4
         },
         {
           "ticker": "CCB",
           "symbol": "601939.SS",
-          "latestPrice": 11.75,
+          "latestPrice": 11.71,
           "latestDate": "2026-12",
-          "yoyPct": 32.4
+          "yoyPct": 31.9
         },
         {
           "ticker": "CITIC Sec",
           "symbol": "600030.SS",
-          "latestPrice": 25.32,
+          "latestPrice": 25.38,
           "latestDate": "2026-12",
-          "yoyPct": -9.6
+          "yoyPct": -9.4
         }
       ]
     },
@@ -32713,9 +32724,9 @@
       "origin": "Market Feed",
       "freshness": "fresh",
       "latestDate": "2026-12",
-      "latestValue": 171.55,
-      "latestYoy": 26.55,
-      "latestPop": 1.71,
+      "latestValue": 171.34,
+      "latestYoy": 26.39,
+      "latestPop": 1.59,
       "observations": [
         {
           "date": "2014-12",
@@ -33583,32 +33594,32 @@
         },
         {
           "date": "2026-12",
-          "value": 171.55,
-          "yoy": 26.55,
-          "pop": 1.71
+          "value": 171.34,
+          "yoy": 26.39,
+          "pop": 1.59
         }
       ],
       "constituents": [
         {
           "ticker": "Mindray",
           "symbol": "300760.SZ",
-          "latestPrice": 182.28,
+          "latestPrice": 182.08,
           "latestDate": "2026-12",
-          "yoyPct": -2.1
+          "yoyPct": -2.2
         },
         {
           "ticker": "Hengrui",
           "symbol": "600276.SS",
-          "latestPrice": 43.37,
+          "latestPrice": 43.22,
           "latestDate": "2026-12",
-          "yoyPct": -26.9
+          "yoyPct": -27.2
         },
         {
           "ticker": "WuXi AppTec",
           "symbol": "603259.SS",
-          "latestPrice": 154.85,
+          "latestPrice": 154.5,
           "latestDate": "2026-12",
-          "yoyPct": 74.9
+          "yoyPct": 74.5
         },
         {
           "ticker": "WuXi Bio",
@@ -33620,9 +33631,9 @@
         {
           "ticker": "Baiyao",
           "symbol": "000538.SZ",
-          "latestPrice": 58.39,
+          "latestPrice": 58.54,
           "latestDate": "2026-12",
-          "yoyPct": 7.9
+          "yoyPct": 8.1
         }
       ]
     },
@@ -33639,12 +33650,12 @@
       "weight": 1.5,
       "sourceName": "Bank for International Settlements (BIS)",
       "sourceCode": "BIS / WS_TC / Q.CN.H.A.M.770.A",
-      "origin": "BIS / DBnomics API",
-      "freshness": "aging",
-      "latestDate": "2024-Q4",
-      "latestValue": 60.0,
-      "latestYoy": -0.5,
-      "latestPop": -0.1,
+      "origin": "BIS SDMX API",
+      "freshness": "fresh",
+      "latestDate": "2026-Q2",
+      "latestValue": 56.2,
+      "latestYoy": -3.5,
+      "latestPop": -1.3,
       "observations": [
         {
           "date": "2006-Q1",
@@ -33702,15 +33713,15 @@
         },
         {
           "date": "2008-Q2",
-          "value": 18.3,
-          "yoy": -0.3,
-          "pop": -0.2
+          "value": 18.4,
+          "yoy": -0.2,
+          "pop": -0.1
         },
         {
           "date": "2008-Q3",
           "value": 18.1,
           "yoy": -1.0,
-          "pop": -0.2
+          "pop": -0.3
         },
         {
           "date": "2008-Q4",
@@ -33727,7 +33738,7 @@
         {
           "date": "2009-Q2",
           "value": 20.2,
-          "yoy": 1.9,
+          "yoy": 1.8,
           "pop": 1.6
         },
         {
@@ -34086,21 +34097,57 @@
         },
         {
           "date": "2024-Q2",
-          "value": 60.4,
-          "yoy": -0.3,
-          "pop": -0.5
+          "value": 60.5,
+          "yoy": -0.2,
+          "pop": -0.4
         },
         {
           "date": "2024-Q3",
-          "value": 60.1,
-          "yoy": -0.7,
+          "value": 60.2,
+          "yoy": -0.6,
           "pop": -0.3
         },
         {
           "date": "2024-Q4",
           "value": 60.0,
           "yoy": -0.5,
-          "pop": -0.1
+          "pop": -0.2
+        },
+        {
+          "date": "2025-Q1",
+          "value": 60.2,
+          "yoy": -0.7,
+          "pop": 0.2
+        },
+        {
+          "date": "2025-Q2",
+          "value": 59.7,
+          "yoy": -0.8,
+          "pop": -0.5
+        },
+        {
+          "date": "2025-Q3",
+          "value": 59.0,
+          "yoy": -1.2,
+          "pop": -0.7
+        },
+        {
+          "date": "2025-Q4",
+          "value": 58.0,
+          "yoy": -2.0,
+          "pop": -1.0
+        },
+        {
+          "date": "2026-Q1",
+          "value": 57.5,
+          "yoy": -2.7,
+          "pop": -0.5
+        },
+        {
+          "date": "2026-Q2",
+          "value": 56.2,
+          "yoy": -3.5,
+          "pop": -1.3
         }
       ]
     },
@@ -34117,12 +34164,12 @@
       "weight": 0.0,
       "sourceName": "Bank for International Settlements (BIS)",
       "sourceCode": "BIS / WS_TC / Q.CN.H.A.M.XDC.A",
-      "origin": "BIS / DBnomics API",
-      "freshness": "aging",
-      "latestDate": "2024-Q4",
-      "latestValue": 80.8982,
-      "latestYoy": 3.39,
-      "latestPop": 0.91,
+      "origin": "BIS SDMX API",
+      "freshness": "fresh",
+      "latestDate": "2026-Q2",
+      "latestValue": 80.8718,
+      "latestYoy": -1.42,
+      "latestPop": -0.87,
       "observations": [
         {
           "date": "2006-Q1",
@@ -34579,6 +34626,42 @@
           "value": 80.8982,
           "yoy": 3.39,
           "pop": 0.91
+        },
+        {
+          "date": "2025-Q1",
+          "value": 81.9631,
+          "yoy": 2.93,
+          "pop": 1.32
+        },
+        {
+          "date": "2025-Q2",
+          "value": 82.0338,
+          "yoy": 2.89,
+          "pop": 0.09
+        },
+        {
+          "date": "2025-Q3",
+          "value": 81.9014,
+          "yoy": 2.16,
+          "pop": -0.16
+        },
+        {
+          "date": "2025-Q4",
+          "value": 81.2577,
+          "yoy": 0.44,
+          "pop": -0.79
+        },
+        {
+          "date": "2026-Q1",
+          "value": 81.5789,
+          "yoy": -0.47,
+          "pop": 0.4
+        },
+        {
+          "date": "2026-Q2",
+          "value": 80.8718,
+          "yoy": -1.42,
+          "pop": -0.87
         }
       ]
     },
@@ -34595,11 +34678,11 @@
       "weight": 1.3,
       "sourceName": "Bank for International Settlements (BIS)",
       "sourceCode": "BIS / WS_DSR / Q.CN.P",
-      "origin": "BIS / DBnomics API",
-      "freshness": "aging",
-      "latestDate": "2024-Q4",
-      "latestValue": 18.5,
-      "latestYoy": 0.3,
+      "origin": "BIS SDMX API",
+      "freshness": "fresh",
+      "latestDate": "2026-Q2",
+      "latestValue": 19.0,
+      "latestYoy": 0.2,
       "latestPop": -0.1,
       "observations": [
         {
@@ -34706,15 +34789,15 @@
         },
         {
           "date": "2004-Q2",
-          "value": 12.4,
-          "yoy": 0.0,
-          "pop": -0.3
+          "value": 12.3,
+          "yoy": -0.1,
+          "pop": -0.4
         },
         {
           "date": "2004-Q3",
           "value": 12.1,
           "yoy": -0.5,
-          "pop": -0.3
+          "pop": -0.2
         },
         {
           "date": "2004-Q4",
@@ -34731,7 +34814,7 @@
         {
           "date": "2005-Q2",
           "value": 11.7,
-          "yoy": -0.7,
+          "yoy": -0.6,
           "pop": -0.3
         },
         {
@@ -35096,110 +35179,146 @@
         },
         {
           "date": "2020-Q3",
-          "value": 18.2,
-          "yoy": 1.3,
-          "pop": 0.1
+          "value": 18.1,
+          "yoy": 1.2,
+          "pop": 0.0
         },
         {
           "date": "2020-Q4",
-          "value": 17.9,
-          "yoy": 1.1,
+          "value": 17.8,
+          "yoy": 1.0,
           "pop": -0.3
         },
         {
           "date": "2021-Q1",
-          "value": 17.8,
-          "yoy": 0.1,
+          "value": 17.7,
+          "yoy": 0.0,
           "pop": -0.1
         },
         {
           "date": "2021-Q2",
-          "value": 17.6,
-          "yoy": -0.5,
-          "pop": -0.2
+          "value": 17.4,
+          "yoy": -0.7,
+          "pop": -0.3
         },
         {
           "date": "2021-Q3",
-          "value": 17.4,
-          "yoy": -0.8,
+          "value": 17.2,
+          "yoy": -0.9,
           "pop": -0.2
         },
         {
           "date": "2021-Q4",
-          "value": 17.1,
-          "yoy": -0.8,
+          "value": 16.9,
+          "yoy": -0.9,
           "pop": -0.3
         },
         {
           "date": "2022-Q1",
-          "value": 17.4,
-          "yoy": -0.4,
+          "value": 17.2,
+          "yoy": -0.5,
           "pop": 0.3
         },
         {
           "date": "2022-Q2",
-          "value": 17.6,
+          "value": 17.4,
           "yoy": 0.0,
           "pop": 0.2
         },
         {
           "date": "2022-Q3",
-          "value": 17.6,
+          "value": 17.4,
           "yoy": 0.2,
           "pop": 0.0
         },
         {
           "date": "2022-Q4",
-          "value": 17.6,
+          "value": 17.4,
           "yoy": 0.5,
           "pop": 0.0
         },
         {
           "date": "2023-Q1",
-          "value": 18.2,
+          "value": 18.0,
           "yoy": 0.8,
           "pop": 0.6
         },
         {
           "date": "2023-Q2",
-          "value": 18.2,
+          "value": 18.0,
           "yoy": 0.6,
           "pop": 0.0
         },
         {
           "date": "2023-Q3",
-          "value": 18.3,
-          "yoy": 0.7,
-          "pop": 0.1
+          "value": 18.0,
+          "yoy": 0.6,
+          "pop": 0.0
         },
         {
           "date": "2023-Q4",
-          "value": 18.2,
-          "yoy": 0.6,
+          "value": 17.9,
+          "yoy": 0.5,
           "pop": -0.1
         },
         {
           "date": "2024-Q1",
-          "value": 18.6,
-          "yoy": 0.4,
-          "pop": 0.4
+          "value": 18.5,
+          "yoy": 0.5,
+          "pop": 0.6
         },
         {
           "date": "2024-Q2",
-          "value": 18.6,
-          "yoy": 0.4,
+          "value": 18.5,
+          "yoy": 0.5,
           "pop": 0.0
         },
         {
           "date": "2024-Q3",
-          "value": 18.6,
-          "yoy": 0.3,
+          "value": 18.5,
+          "yoy": 0.5,
           "pop": 0.0
         },
         {
           "date": "2024-Q4",
-          "value": 18.5,
+          "value": 18.4,
+          "yoy": 0.5,
+          "pop": -0.1
+        },
+        {
+          "date": "2025-Q1",
+          "value": 18.8,
           "yoy": 0.3,
+          "pop": 0.4
+        },
+        {
+          "date": "2025-Q2",
+          "value": 18.8,
+          "yoy": 0.3,
+          "pop": 0.0
+        },
+        {
+          "date": "2025-Q3",
+          "value": 18.8,
+          "yoy": 0.3,
+          "pop": 0.0
+        },
+        {
+          "date": "2025-Q4",
+          "value": 18.8,
+          "yoy": 0.4,
+          "pop": 0.0
+        },
+        {
+          "date": "2026-Q1",
+          "value": 19.1,
+          "yoy": 0.3,
+          "pop": 0.3
+        },
+        {
+          "date": "2026-Q2",
+          "value": 19.0,
+          "yoy": 0.2,
           "pop": -0.1
         }
       ]
@@ -35217,612 +35336,648 @@
       "weight": 1.0,
       "sourceName": "Bank for International Settlements (BIS)",
       "sourceCode": "BIS / WS_CREDIT_GAP / Q.CN.P.A.C",
-      "origin": "BIS / DBnomics API",
-      "freshness": "aging",
-      "latestDate": "2024-Q4",
-      "latestValue": -8.7,
-      "latestYoy": -0.3,
-      "latestPop": -2.1,
+      "origin": "BIS SDMX API",
+      "freshness": "fresh",
+      "latestDate": "2026-Q2",
+      "latestValue": -7.6847,
+      "latestYoy": -2.35,
+      "latestPop": -2.51,
       "observations": [
         {
           "date": "2000-Q1",
-          "value": 14.5,
+          "value": 14.5341,
           "yoy": null,
           "pop": null
         },
         {
           "date": "2000-Q2",
-          "value": 10.1,
+          "value": 10.0729,
           "yoy": null,
-          "pop": -4.4
+          "pop": -4.46
         },
         {
           "date": "2000-Q3",
-          "value": 9.9,
+          "value": 9.9544,
           "yoy": null,
-          "pop": -0.2
+          "pop": -0.12
         },
         {
           "date": "2000-Q4",
-          "value": 11.2,
+          "value": 11.2329,
           "yoy": null,
-          "pop": 1.3
+          "pop": 1.28
         },
         {
           "date": "2001-Q1",
-          "value": 1.3,
-          "yoy": -13.2,
-          "pop": -9.9
+          "value": 1.3638,
+          "yoy": -13.17,
+          "pop": -9.87
         },
         {
           "date": "2001-Q2",
-          "value": 2.1,
-          "yoy": -8.0,
-          "pop": 0.8
+          "value": 2.2024,
+          "yoy": -7.87,
+          "pop": 0.84
         },
         {
           "date": "2001-Q3",
-          "value": 1.1,
-          "yoy": -8.8,
-          "pop": -1.0
+          "value": 1.1868,
+          "yoy": -8.77,
+          "pop": -1.02
         },
         {
           "date": "2001-Q4",
-          "value": 1.1,
-          "yoy": -10.1,
-          "pop": 0.0
+          "value": 1.2375,
+          "yoy": -10.0,
+          "pop": 0.05
         },
         {
           "date": "2002-Q1",
-          "value": 8.3,
-          "yoy": 7.0,
-          "pop": 7.2
+          "value": 8.3882,
+          "yoy": 7.02,
+          "pop": 7.15
         },
         {
           "date": "2002-Q2",
-          "value": 9.4,
-          "yoy": 7.3,
-          "pop": 1.1
+          "value": 9.5116,
+          "yoy": 7.31,
+          "pop": 1.12
         },
         {
           "date": "2002-Q3",
-          "value": 10.0,
-          "yoy": 8.9,
-          "pop": 0.6
+          "value": 10.062,
+          "yoy": 8.88,
+          "pop": 0.55
         },
         {
           "date": "2002-Q4",
-          "value": 10.0,
-          "yoy": 8.9,
-          "pop": 0.0
+          "value": 10.0737,
+          "yoy": 8.84,
+          "pop": 0.01
         },
         {
           "date": "2003-Q1",
-          "value": 11.5,
-          "yoy": 3.2,
+          "value": 11.5697,
+          "yoy": 3.18,
           "pop": 1.5
         },
         {
           "date": "2003-Q2",
-          "value": 15.0,
-          "yoy": 5.6,
-          "pop": 3.5
+          "value": 15.1015,
+          "yoy": 5.59,
+          "pop": 3.53
         },
         {
           "date": "2003-Q3",
-          "value": 15.3,
-          "yoy": 5.3,
-          "pop": 0.3
+          "value": 15.3854,
+          "yoy": 5.32,
+          "pop": 0.28
         },
         {
           "date": "2003-Q4",
-          "value": 12.3,
-          "yoy": 2.3,
-          "pop": -3.0
+          "value": 12.4527,
+          "yoy": 2.38,
+          "pop": -2.93
         },
         {
           "date": "2004-Q1",
-          "value": 13.6,
-          "yoy": 2.1,
-          "pop": 1.3
+          "value": 13.7676,
+          "yoy": 2.2,
+          "pop": 1.31
         },
         {
           "date": "2004-Q2",
-          "value": 8.9,
-          "yoy": -6.1,
-          "pop": -4.7
+          "value": 9.0376,
+          "yoy": -6.06,
+          "pop": -4.73
         },
         {
           "date": "2004-Q3",
-          "value": 5.7,
-          "yoy": -9.6,
-          "pop": -3.2
+          "value": 5.7934,
+          "yoy": -9.59,
+          "pop": -3.24
         },
         {
           "date": "2004-Q4",
-          "value": 3.4,
-          "yoy": -8.9,
-          "pop": -2.3
+          "value": 3.5239,
+          "yoy": -8.93,
+          "pop": -2.27
         },
         {
           "date": "2005-Q1",
-          "value": 1.3,
-          "yoy": -12.3,
-          "pop": -2.1
+          "value": 1.4573,
+          "yoy": -12.31,
+          "pop": -2.07
         },
         {
           "date": "2005-Q2",
-          "value": -2.3,
+          "value": -2.159,
           "yoy": -11.2,
-          "pop": -3.6
+          "pop": -3.62
         },
         {
           "date": "2005-Q3",
-          "value": -3.6,
-          "yoy": -9.3,
-          "pop": -1.3
+          "value": -3.4839,
+          "yoy": -9.28,
+          "pop": -1.32
         },
         {
           "date": "2005-Q4",
-          "value": -5.7,
-          "yoy": -9.1,
-          "pop": -2.1
+          "value": -5.5149,
+          "yoy": -9.04,
+          "pop": -2.03
         },
         {
           "date": "2006-Q1",
-          "value": -3.0,
-          "yoy": -4.3,
-          "pop": 2.7
+          "value": -2.8248,
+          "yoy": -4.28,
+          "pop": 2.69
         },
         {
           "date": "2006-Q2",
-          "value": -2.6,
-          "yoy": -0.3,
-          "pop": 0.4
+          "value": -2.4686,
+          "yoy": -0.31,
+          "pop": 0.36
         },
         {
           "date": "2006-Q3",
-          "value": -4.4,
-          "yoy": -0.8,
-          "pop": -1.8
+          "value": -4.2143,
+          "yoy": -0.73,
+          "pop": -1.75
         },
         {
           "date": "2006-Q4",
-          "value": -6.6,
-          "yoy": -0.9,
-          "pop": -2.2
+          "value": -6.4492,
+          "yoy": -0.93,
+          "pop": -2.23
         },
         {
           "date": "2007-Q1",
-          "value": -5.4,
-          "yoy": -2.4,
-          "pop": 1.2
+          "value": -5.1957,
+          "yoy": -2.37,
+          "pop": 1.25
         },
         {
           "date": "2007-Q2",
-          "value": -5.2,
-          "yoy": -2.6,
-          "pop": 0.2
+          "value": -5.0586,
+          "yoy": -2.59,
+          "pop": 0.14
         },
         {
           "date": "2007-Q3",
-          "value": -6.4,
-          "yoy": -2.0,
-          "pop": -1.2
+          "value": -6.2217,
+          "yoy": -2.01,
+          "pop": -1.16
         },
         {
           "date": "2007-Q4",
-          "value": -9.4,
-          "yoy": -2.8,
+          "value": -9.2249,
+          "yoy": -2.78,
           "pop": -3.0
         },
         {
           "date": "2008-Q1",
-          "value": -9.1,
-          "yoy": -3.7,
-          "pop": 0.3
+          "value": -8.8645,
+          "yoy": -3.67,
+          "pop": 0.36
         },
         {
           "date": "2008-Q2",
-          "value": -9.9,
-          "yoy": -4.7,
-          "pop": -0.8
+          "value": -9.7157,
+          "yoy": -4.66,
+          "pop": -0.85
         },
         {
           "date": "2008-Q3",
-          "value": -10.4,
-          "yoy": -4.0,
-          "pop": -0.5
+          "value": -10.2712,
+          "yoy": -4.05,
+          "pop": -0.56
         },
         {
           "date": "2008-Q4",
-          "value": -10.9,
-          "yoy": -1.5,
-          "pop": -0.5
+          "value": -10.7052,
+          "yoy": -1.48,
+          "pop": -0.43
         },
         {
           "date": "2009-Q1",
-          "value": 0.7,
-          "yoy": 9.8,
-          "pop": 11.6
+          "value": 0.8226,
+          "yoy": 9.69,
+          "pop": 11.53
         },
         {
           "date": "2009-Q2",
-          "value": 8.6,
+          "value": 8.7855,
           "yoy": 18.5,
-          "pop": 7.9
+          "pop": 7.96
         },
         {
           "date": "2009-Q3",
-          "value": 11.5,
-          "yoy": 21.9,
-          "pop": 2.9
+          "value": 11.7099,
+          "yoy": 21.98,
+          "pop": 2.92
         },
         {
           "date": "2009-Q4",
-          "value": 11.8,
-          "yoy": 22.7,
-          "pop": 0.3
+          "value": 11.9256,
+          "yoy": 22.63,
+          "pop": 0.22
         },
         {
           "date": "2010-Q1",
-          "value": 13.3,
-          "yoy": 12.6,
-          "pop": 1.5
+          "value": 13.3968,
+          "yoy": 12.57,
+          "pop": 1.47
         },
         {
           "date": "2010-Q2",
-          "value": 13.8,
-          "yoy": 5.2,
-          "pop": 0.5
+          "value": 13.9303,
+          "yoy": 5.14,
+          "pop": 0.53
         },
         {
           "date": "2010-Q3",
-          "value": 12.3,
-          "yoy": 0.8,
-          "pop": -1.5
+          "value": 12.4419,
+          "yoy": 0.73,
+          "pop": -1.49
         },
         {
           "date": "2010-Q4",
-          "value": 10.5,
+          "value": 10.6228,
           "yoy": -1.3,
-          "pop": -1.8
+          "pop": -1.82
         },
         {
           "date": "2011-Q1",
-          "value": 9.5,
-          "yoy": -3.8,
-          "pop": -1.0
+          "value": 9.6594,
+          "yoy": -3.74,
+          "pop": -0.96
         },
         {
           "date": "2011-Q2",
-          "value": 8.2,
-          "yoy": -5.6,
-          "pop": -1.3
+          "value": 8.2933,
+          "yoy": -5.64,
+          "pop": -1.37
         },
         {
           "date": "2011-Q3",
-          "value": 5.7,
-          "yoy": -6.6,
-          "pop": -2.5
+          "value": 5.8804,
+          "yoy": -6.56,
+          "pop": -2.41
         },
         {
           "date": "2011-Q4",
-          "value": 5.7,
-          "yoy": -4.8,
-          "pop": 0.0
+          "value": 5.8477,
+          "yoy": -4.78,
+          "pop": -0.03
         },
         {
           "date": "2012-Q1",
-          "value": 7.6,
-          "yoy": -1.9,
+          "value": 7.7475,
+          "yoy": -1.91,
           "pop": 1.9
         },
         {
           "date": "2012-Q2",
-          "value": 8.9,
+          "value": 8.996,
           "yoy": 0.7,
-          "pop": 1.3
+          "pop": 1.25
         },
         {
           "date": "2012-Q3",
-          "value": 10.8,
-          "yoy": 5.1,
-          "pop": 1.9
+          "value": 10.9145,
+          "yoy": 5.03,
+          "pop": 1.92
         },
         {
           "date": "2012-Q4",
-          "value": 12.0,
-          "yoy": 6.3,
-          "pop": 1.2
+          "value": 12.1743,
+          "yoy": 6.33,
+          "pop": 1.26
         },
         {
           "date": "2013-Q1",
-          "value": 16.1,
-          "yoy": 8.5,
-          "pop": 4.1
+          "value": 16.1891,
+          "yoy": 8.44,
+          "pop": 4.01
         },
         {
           "date": "2013-Q2",
-          "value": 17.2,
-          "yoy": 8.3,
-          "pop": 1.1
+          "value": 17.3056,
+          "yoy": 8.31,
+          "pop": 1.12
         },
         {
           "date": "2013-Q3",
-          "value": 18.2,
-          "yoy": 7.4,
-          "pop": 1.0
+          "value": 18.2778,
+          "yoy": 7.36,
+          "pop": 0.97
         },
         {
           "date": "2013-Q4",
-          "value": 17.0,
-          "yoy": 5.0,
-          "pop": -1.2
+          "value": 17.1413,
+          "yoy": 4.97,
+          "pop": -1.14
         },
         {
           "date": "2014-Q1",
-          "value": 19.3,
-          "yoy": 3.2,
-          "pop": 2.3
+          "value": 19.3687,
+          "yoy": 3.18,
+          "pop": 2.23
         },
         {
           "date": "2014-Q2",
-          "value": 20.3,
-          "yoy": 3.1,
-          "pop": 1.0
+          "value": 20.4149,
+          "yoy": 3.11,
+          "pop": 1.05
         },
         {
           "date": "2014-Q3",
-          "value": 18.7,
-          "yoy": 0.5,
-          "pop": -1.6
+          "value": 18.8566,
+          "yoy": 0.58,
+          "pop": -1.56
         },
         {
           "date": "2014-Q4",
-          "value": 18.5,
-          "yoy": 1.5,
-          "pop": -0.2
+          "value": 18.6129,
+          "yoy": 1.47,
+          "pop": -0.24
         },
         {
           "date": "2015-Q1",
-          "value": 20.4,
-          "yoy": 1.1,
-          "pop": 1.9
+          "value": 20.5003,
+          "yoy": 1.13,
+          "pop": 1.89
         },
         {
           "date": "2015-Q2",
-          "value": 20.9,
-          "yoy": 0.6,
-          "pop": 0.5
+          "value": 20.9501,
+          "yoy": 0.54,
+          "pop": 0.45
         },
         {
           "date": "2015-Q3",
-          "value": 21.7,
-          "yoy": 3.0,
-          "pop": 0.8
+          "value": 21.7849,
+          "yoy": 2.93,
+          "pop": 0.83
         },
         {
           "date": "2015-Q4",
-          "value": 23.8,
-          "yoy": 5.3,
-          "pop": 2.1
+          "value": 23.9041,
+          "yoy": 5.29,
+          "pop": 2.12
         },
         {
           "date": "2016-Q1",
-          "value": 25.4,
-          "yoy": 5.0,
-          "pop": 1.6
+          "value": 25.4452,
+          "yoy": 4.94,
+          "pop": 1.54
         },
         {
           "date": "2016-Q2",
-          "value": 21.7,
-          "yoy": 0.8,
-          "pop": -3.7
+          "value": 21.826,
+          "yoy": 0.88,
+          "pop": -3.62
         },
         {
           "date": "2016-Q3",
-          "value": 18.3,
-          "yoy": -3.4,
-          "pop": -3.4
+          "value": 18.403,
+          "yoy": -3.38,
+          "pop": -3.42
         },
         {
           "date": "2016-Q4",
-          "value": 15.8,
-          "yoy": -8.0,
-          "pop": -2.5
+          "value": 15.8731,
+          "yoy": -8.03,
+          "pop": -2.53
         },
         {
           "date": "2017-Q1",
-          "value": 14.2,
-          "yoy": -11.2,
-          "pop": -1.6
+          "value": 14.2863,
+          "yoy": -11.16,
+          "pop": -1.59
         },
         {
           "date": "2017-Q2",
-          "value": 9.9,
-          "yoy": -11.8,
-          "pop": -4.3
+          "value": 9.9596,
+          "yoy": -11.87,
+          "pop": -4.33
         },
         {
           "date": "2017-Q3",
-          "value": 6.4,
-          "yoy": -11.9,
-          "pop": -3.5
+          "value": 6.4515,
+          "yoy": -11.95,
+          "pop": -3.51
         },
         {
           "date": "2017-Q4",
-          "value": 2.3,
+          "value": 2.3743,
           "yoy": -13.5,
-          "pop": -4.1
+          "pop": -4.08
         },
         {
           "date": "2018-Q1",
-          "value": 1.0,
-          "yoy": -13.2,
-          "pop": -1.3
+          "value": 1.1059,
+          "yoy": -13.18,
+          "pop": -1.27
         },
         {
           "date": "2018-Q2",
-          "value": -2.0,
-          "yoy": -11.9,
-          "pop": -3.0
+          "value": -1.9792,
+          "yoy": -11.94,
+          "pop": -3.09
         },
         {
           "date": "2018-Q3",
-          "value": -5.0,
-          "yoy": -11.4,
-          "pop": -3.0
+          "value": -4.914,
+          "yoy": -11.37,
+          "pop": -2.93
         },
         {
           "date": "2018-Q4",
-          "value": -7.7,
-          "yoy": -10.0,
+          "value": -7.6107,
+          "yoy": -9.98,
           "pop": -2.7
         },
         {
           "date": "2019-Q1",
-          "value": -5.5,
-          "yoy": -6.5,
-          "pop": 2.2
+          "value": -5.4753,
+          "yoy": -6.58,
+          "pop": 2.14
         },
         {
           "date": "2019-Q2",
-          "value": -6.9,
-          "yoy": -4.9,
-          "pop": -1.4
+          "value": -6.8581,
+          "yoy": -4.88,
+          "pop": -1.38
         },
         {
           "date": "2019-Q3",
-          "value": -7.7,
-          "yoy": -2.7,
-          "pop": -0.8
+          "value": -7.6248,
+          "yoy": -2.71,
+          "pop": -0.77
         },
         {
           "date": "2019-Q4",
-          "value": -8.8,
-          "yoy": -1.1,
-          "pop": -1.1
+          "value": -8.7604,
+          "yoy": -1.15,
+          "pop": -1.14
         },
         {
           "date": "2020-Q1",
-          "value": -0.2,
-          "yoy": 5.3,
-          "pop": 8.6
+          "value": -0.4759,
+          "yoy": 5.0,
+          "pop": 8.28
         },
         {
           "date": "2020-Q2",
-          "value": 2.8,
-          "yoy": 9.7,
-          "pop": 3.0
+          "value": 2.3084,
+          "yoy": 9.17,
+          "pop": 2.78
         },
         {
           "date": "2020-Q3",
-          "value": 2.5,
-          "yoy": 10.2,
-          "pop": -0.3
+          "value": 1.7968,
+          "yoy": 9.42,
+          "pop": -0.51
         },
         {
           "date": "2020-Q4",
-          "value": -0.8,
-          "yoy": 8.0,
-          "pop": -3.3
-        },
-        {
-          "date": "2021-Q1",
-          "value": -3.9,
-          "yoy": -3.7,
-          "pop": -3.1
-        },
-        {
-          "date": "2021-Q2",
-          "value": -7.4,
-          "yoy": -10.2,
+          "value": -1.7075,
+          "yoy": 7.05,
           "pop": -3.5
         },
         {
+          "date": "2021-Q1",
+          "value": -4.9772,
+          "yoy": -4.5,
+          "pop": -3.27
+        },
+        {
+          "date": "2021-Q2",
+          "value": -8.5881,
+          "yoy": -10.9,
+          "pop": -3.61
+        },
+        {
           "date": "2021-Q3",
-          "value": -9.9,
-          "yoy": -12.4,
-          "pop": -2.5
+          "value": -11.326,
+          "yoy": -13.12,
+          "pop": -2.74
         },
         {
           "date": "2021-Q4",
-          "value": -13.2,
-          "yoy": -12.4,
-          "pop": -3.3
+          "value": -14.7642,
+          "yoy": -13.06,
+          "pop": -3.44
         },
         {
           "date": "2022-Q1",
-          "value": -10.8,
-          "yoy": -6.9,
-          "pop": 2.4
+          "value": -12.3382,
+          "yoy": -7.36,
+          "pop": 2.43
         },
         {
           "date": "2022-Q2",
-          "value": -9.7,
-          "yoy": -2.3,
-          "pop": 1.1
+          "value": -11.1467,
+          "yoy": -2.56,
+          "pop": 1.19
         },
         {
           "date": "2022-Q3",
-          "value": -10.0,
-          "yoy": -0.1,
-          "pop": -0.3
+          "value": -11.3799,
+          "yoy": -0.05,
+          "pop": -0.23
         },
         {
           "date": "2022-Q4",
-          "value": -10.9,
-          "yoy": 2.3,
-          "pop": -0.9
+          "value": -12.2548,
+          "yoy": 2.51,
+          "pop": -0.87
         },
         {
           "date": "2023-Q1",
-          "value": -5.9,
-          "yoy": 4.9,
-          "pop": 5.0
+          "value": -7.176,
+          "yoy": 5.16,
+          "pop": 5.08
         },
         {
           "date": "2023-Q2",
-          "value": -6.4,
-          "yoy": 3.3,
-          "pop": -0.5
+          "value": -7.5604,
+          "yoy": 3.59,
+          "pop": -0.38
         },
         {
           "date": "2023-Q3",
-          "value": -6.7,
-          "yoy": 3.3,
-          "pop": -0.3
+          "value": -7.779,
+          "yoy": 3.6,
+          "pop": -0.22
         },
         {
           "date": "2023-Q4",
-          "value": -8.4,
-          "yoy": 2.5,
-          "pop": -1.7
+          "value": -9.408,
+          "yoy": 2.85,
+          "pop": -1.63
         },
         {
           "date": "2024-Q1",
-          "value": -4.6,
-          "yoy": 1.3,
-          "pop": 3.8
+          "value": -5.0869,
+          "yoy": 2.09,
+          "pop": 4.32
         },
         {
           "date": "2024-Q2",
-          "value": -5.8,
-          "yoy": 0.6,
-          "pop": -1.2
+          "value": -5.6876,
+          "yoy": 1.87,
+          "pop": -0.6
         },
         {
           "date": "2024-Q3",
-          "value": -6.6,
-          "yoy": 0.1,
-          "pop": -0.8
+          "value": -6.0105,
+          "yoy": 1.77,
+          "pop": -0.32
         },
         {
           "date": "2024-Q4",
-          "value": -8.7,
-          "yoy": -0.3,
-          "pop": -2.1
+          "value": -7.6583,
+          "yoy": 1.75,
+          "pop": -1.65
+        },
+        {
+          "date": "2025-Q1",
+          "value": -4.4911,
+          "yoy": 0.6,
+          "pop": 3.17
+        },
+        {
+          "date": "2025-Q2",
+          "value": -5.3301,
+          "yoy": 0.36,
+          "pop": -0.84
+        },
+        {
+          "date": "2025-Q3",
+          "value": -6.4197,
+          "yoy": -0.41,
+          "pop": -1.09
+        },
+        {
+          "date": "2025-Q4",
+          "value": -7.7267,
+          "yoy": -0.07,
+          "pop": -1.31
+        },
+        {
+          "date": "2026-Q1",
+          "value": -5.1768,
+          "yoy": -0.69,
+          "pop": 2.55
+        },
+        {
+          "date": "2026-Q2",
+          "value": -7.6847,
+          "yoy": -2.35,
+          "pop": -2.51
         }
       ]
     },
@@ -35839,12 +35994,12 @@
       "weight": 0.9,
       "sourceName": "Bank for International Settlements (BIS)",
       "sourceCode": "BIS / WS_TC / Q.CN.P.A.M.770.A",
-      "origin": "BIS / DBnomics API",
-      "freshness": "aging",
-      "latestDate": "2024-Q4",
-      "latestValue": 198.1,
-      "latestYoy": 2.9,
-      "latestPop": -1.4,
+      "origin": "BIS SDMX API",
+      "freshness": "fresh",
+      "latestDate": "2026-Q2",
+      "latestValue": 202.1,
+      "latestYoy": 0.4,
+      "latestPop": -1.9,
       "observations": [
         {
           "date": "2000-Q1",
@@ -35866,15 +36021,15 @@
         },
         {
           "date": "2000-Q4",
-          "value": 104.4,
+          "value": 104.5,
           "yoy": null,
-          "pop": 2.5
+          "pop": 2.6
         },
         {
           "date": "2001-Q1",
           "value": 95.2,
           "yoy": -8.9,
-          "pop": -9.2
+          "pop": -9.3
         },
         {
           "date": "2001-Q2",
@@ -35891,20 +36046,20 @@
         {
           "date": "2001-Q4",
           "value": 96.9,
-          "yoy": -7.5,
+          "yoy": -7.6,
           "pop": 0.6
         },
         {
           "date": "2002-Q1",
-          "value": 105.1,
-          "yoy": 9.9,
-          "pop": 8.2
+          "value": 105.2,
+          "yoy": 10.0,
+          "pop": 8.3
         },
         {
           "date": "2002-Q2",
           "value": 107.5,
           "yoy": 10.8,
-          "pop": 2.4
+          "pop": 2.3
         },
         {
           "date": "2002-Q3",
@@ -35921,7 +36076,7 @@
         {
           "date": "2003-Q1",
           "value": 113.3,
-          "yoy": 8.2,
+          "yoy": 8.1,
           "pop": 2.8
         },
         {
@@ -35938,15 +36093,15 @@
         },
         {
           "date": "2003-Q4",
-          "value": 118.9,
-          "yoy": 8.4,
-          "pop": -1.5
+          "value": 119.0,
+          "yoy": 8.5,
+          "pop": -1.4
         },
         {
           "date": "2004-Q1",
           "value": 121.8,
           "yoy": 8.5,
-          "pop": 2.9
+          "pop": 2.8
         },
         {
           "date": "2004-Q2",
@@ -35963,7 +36118,7 @@
         {
           "date": "2004-Q4",
           "value": 114.9,
-          "yoy": -4.0,
+          "yoy": -4.1,
           "pop": -1.4
         },
         {
@@ -36004,15 +36159,15 @@
         },
         {
           "date": "2006-Q3",
-          "value": 111.2,
-          "yoy": 1.3,
-          "pop": -1.2
+          "value": 111.1,
+          "yoy": 1.2,
+          "pop": -1.3
         },
         {
           "date": "2006-Q4",
           "value": 109.2,
           "yoy": 0.9,
-          "pop": -2.0
+          "pop": -1.9
         },
         {
           "date": "2007-Q1",
@@ -36022,15 +36177,15 @@
         },
         {
           "date": "2007-Q2",
-          "value": 111.3,
-          "yoy": -1.1,
-          "pop": 0.5
+          "value": 111.4,
+          "yoy": -1.0,
+          "pop": 0.6
         },
         {
           "date": "2007-Q3",
           "value": 110.5,
-          "yoy": -0.7,
-          "pop": -0.8
+          "yoy": -0.6,
+          "pop": -0.9
         },
         {
           "date": "2007-Q4",
@@ -36047,7 +36202,7 @@
         {
           "date": "2008-Q2",
           "value": 107.3,
-          "yoy": -4.0,
+          "yoy": -4.1,
           "pop": -0.8
         },
         {
@@ -36076,15 +36231,15 @@
         },
         {
           "date": "2009-Q3",
-          "value": 131.7,
-          "yoy": 24.9,
-          "pop": 4.2
+          "value": 131.8,
+          "yoy": 25.0,
+          "pop": 4.3
         },
         {
           "date": "2009-Q4",
           "value": 133.3,
           "yoy": 27.0,
-          "pop": 1.6
+          "pop": 1.5
         },
         {
           "date": "2010-Q1",
@@ -36101,20 +36256,20 @@
         {
           "date": "2010-Q3",
           "value": 138.1,
-          "yoy": 6.4,
+          "yoy": 6.3,
           "pop": -0.1
         },
         {
           "date": "2010-Q4",
-          "value": 137.6,
-          "yoy": 4.3,
-          "pop": -0.5
+          "value": 137.7,
+          "yoy": 4.4,
+          "pop": -0.4
         },
         {
           "date": "2011-Q1",
           "value": 138.0,
           "yoy": 1.8,
-          "pop": 0.4
+          "pop": 0.3
         },
         {
           "date": "2011-Q2",
@@ -36131,7 +36286,7 @@
         {
           "date": "2011-Q4",
           "value": 137.6,
-          "yoy": 0.0,
+          "yoy": -0.1,
           "pop": 1.1
         },
         {
@@ -36238,15 +36393,15 @@
         },
         {
           "date": "2016-Q2",
-          "value": 189.9,
-          "yoy": 11.1,
-          "pop": -1.0
+          "value": 189.8,
+          "yoy": 11.0,
+          "pop": -1.1
         },
         {
           "date": "2016-Q3",
           "value": 188.8,
           "yoy": 6.8,
-          "pop": -1.1
+          "pop": -1.0
         },
         {
           "date": "2016-Q4",
@@ -36263,7 +36418,7 @@
         {
           "date": "2017-Q2",
           "value": 186.7,
-          "yoy": -3.2,
+          "yoy": -3.1,
           "pop": -2.4
         },
         {
@@ -36328,123 +36483,159 @@
         },
         {
           "date": "2020-Q1",
-          "value": 189.8,
-          "yoy": 9.3,
-          "pop": 9.9
+          "value": 189.5,
+          "yoy": 9.0,
+          "pop": 9.6
         },
         {
           "date": "2020-Q2",
-          "value": 194.4,
-          "yoy": 14.3,
-          "pop": 4.6
+          "value": 193.8,
+          "yoy": 13.7,
+          "pop": 4.3
         },
         {
           "date": "2020-Q3",
-          "value": 195.6,
-          "yoy": 15.4,
-          "pop": 1.2
+          "value": 194.7,
+          "yoy": 14.5,
+          "pop": 0.9
         },
         {
           "date": "2020-Q4",
-          "value": 193.6,
-          "yoy": 13.7,
-          "pop": -2.0
+          "value": 192.5,
+          "yoy": 12.6,
+          "pop": -2.2
         },
         {
           "date": "2021-Q1",
-          "value": 191.6,
-          "yoy": 1.8,
-          "pop": -2.0
+          "value": 190.2,
+          "yoy": 0.7,
+          "pop": -2.3
         },
         {
           "date": "2021-Q2",
-          "value": 189.0,
-          "yoy": -5.4,
-          "pop": -2.6
+          "value": 187.5,
+          "yoy": -6.3,
+          "pop": -2.7
         },
         {
           "date": "2021-Q3",
-          "value": 187.3,
-          "yoy": -8.3,
-          "pop": -1.7
+          "value": 185.4,
+          "yoy": -9.3,
+          "pop": -2.1
         },
         {
           "date": "2021-Q4",
-          "value": 184.5,
-          "yoy": -9.1,
-          "pop": -2.8
+          "value": 182.4,
+          "yoy": -10.1,
+          "pop": -3.0
         },
         {
           "date": "2022-Q1",
-          "value": 187.5,
-          "yoy": -4.1,
+          "value": 185.4,
+          "yoy": -4.8,
           "pop": 3.0
         },
         {
           "date": "2022-Q2",
-          "value": 189.4,
-          "yoy": 0.4,
-          "pop": 1.9
+          "value": 187.2,
+          "yoy": -0.3,
+          "pop": 1.8
         },
         {
           "date": "2022-Q3",
-          "value": 189.8,
-          "yoy": 2.5,
-          "pop": 0.4
+          "value": 187.5,
+          "yoy": 2.1,
+          "pop": 0.3
         },
         {
           "date": "2022-Q4",
-          "value": 189.4,
-          "yoy": 4.9,
+          "value": 187.1,
+          "yoy": 4.7,
           "pop": -0.4
         },
         {
           "date": "2023-Q1",
-          "value": 195.3,
-          "yoy": 7.8,
+          "value": 193.0,
+          "yoy": 7.6,
           "pop": 5.9
         },
         {
           "date": "2023-Q2",
-          "value": 195.7,
-          "yoy": 6.3,
+          "value": 193.4,
+          "yoy": 6.2,
           "pop": 0.4
         },
         {
           "date": "2023-Q3",
-          "value": 196.2,
+          "value": 193.9,
           "yoy": 6.4,
           "pop": 0.5
         },
         {
           "date": "2023-Q4",
-          "value": 195.2,
+          "value": 192.9,
           "yoy": 5.8,
           "pop": -1.0
         },
         {
           "date": "2024-Q1",
-          "value": 199.8,
-          "yoy": 4.5,
-          "pop": 4.6
+          "value": 198.0,
+          "yoy": 5.0,
+          "pop": 5.1
         },
         {
           "date": "2024-Q2",
-          "value": 199.6,
-          "yoy": 3.9,
-          "pop": -0.2
+          "value": 198.2,
+          "yoy": 4.8,
+          "pop": 0.2
         },
         {
           "date": "2024-Q3",
-          "value": 199.5,
-          "yoy": 3.3,
-          "pop": -0.1
+          "value": 198.7,
+          "yoy": 4.8,
+          "pop": 0.5
         },
         {
           "date": "2024-Q4",
-          "value": 198.1,
+          "value": 197.7,
+          "yoy": 4.8,
+          "pop": -1.0
+        },
+        {
+          "date": "2025-Q1",
+          "value": 201.7,
+          "yoy": 3.7,
+          "pop": 4.0
+        },
+        {
+          "date": "2025-Q2",
+          "value": 201.7,
+          "yoy": 3.5,
+          "pop": 0.0
+        },
+        {
+          "date": "2025-Q3",
+          "value": 201.3,
+          "yoy": 2.6,
+          "pop": -0.4
+        },
+        {
+          "date": "2025-Q4",
+          "value": 200.6,
           "yoy": 2.9,
-          "pop": -1.4
+          "pop": -0.7
+        },
+        {
+          "date": "2026-Q1",
+          "value": 204.0,
+          "yoy": 2.3,
+          "pop": 3.4
+        },
+        {
+          "date": "2026-Q2",
+          "value": 202.1,
+          "yoy": 0.4,
+          "pop": -1.9
         }
       ]
     },

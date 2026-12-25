@@ -361,16 +361,21 @@ function resolveSourceLinks(series: SeriesItem): SourceLink[] {
     ];
   }
 
-  // BIS series via DBnomics: "BIS / <DATASET> / <SERIES_CODE>"
+  // BIS series: direct BIS SDMX v2 CSV API + BIS Bulk CSV + BIS Data Portal
   if (series.sourceCode.startsWith('BIS / ')) {
     const parts = series.sourceCode.split('/').map((p) => p.trim());
     if (parts.length >= 3) {
       const dataset = parts[1];
       const code = parts[2];
+      const version = dataset === 'WS_TC' ? '2.0' : '1.0';
       return [
         {
-          label: `DBnomics BIS (${code})`,
-          url: `https://db.nomics.world/BIS/${encodeURIComponent(dataset)}/${encodeURIComponent(code)}`,
+          label: `BIS SDMX v2 CSV (${code})`,
+          url: `https://stats.bis.org/api/v2/data/dataflow/BIS/${encodeURIComponent(dataset)}/${version}/${encodeURIComponent(code)}?format=csv`,
+        },
+        {
+          label: `BIS Bulk CSV (${dataset})`,
+          url: `https://data.bis.org/static/bulk/${encodeURIComponent(dataset)}_csv_col.zip`,
         },
         {
           label: 'BIS Data Portal',
